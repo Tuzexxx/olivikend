@@ -1,0 +1,26 @@
+{
+  "name": "olivikend",
+  "version": "1.0.0",
+  "description": "Interaktivní webový mockup společného rodinného projektu s Olívií: víkendové školky, kde si rodiče mohou dopřát volný víkend s naprostou jistotou, zatímco děti vyrážejí na pohádkové výlety v tradičním německém čtyřkolovém vozíku **Bellerwagen** (*Bollerwagen*), pátrají po létajících jednorožcích a tvoří v duhové dílně.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30",
+    "lucide": "^1.87.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.1"
+  }
+}

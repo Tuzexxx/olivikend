@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="bp-title">
+  <title id="bp-title">Technicko-pohádkový designový blueprint vozíku Bellerwagen Duhový Expres</title>
+  <defs>
+    <linearGradient id="bp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#110B28"/>
+      <stop offset="55%" stop-color="#1E1445"/>
+      <stop offset="100%" stop-color="#131B3E"/>
+    </linearGradient>
+    <linearGradient id="bp-rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF4D8D"/>
+      <stop offset="22%" stop-color="#FF9F1C"/>
+      <stop offset="44%" stop-color="#FFD166"/>
+      <stop offset="66%" stop-color="#06D6A0"/>
+      <stop offset="84%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+    <linearGradient id="bp-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7DFB9"/>
+      <stop offset="100%" stop-color="#DFAF70"/>
+    </linearGradient>
+    <linearGradient id="bp-wood-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D49B58"/>
+      <stop offset="100%" stop-color="#A87033"/>
+    </linearGradient>
+    <radialGradient id="bp-glow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#110B28" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bp-grid-sm" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#8B7EC8" stroke-width="0.5" stroke-opacity="0.18"/>
+    </pattern>
+    <pattern id="bp-grid-lg" width="150" height="150" patternUnits="userSpaceOnUse">
+      <rect width="150" height="150" fill="url(#bp-grid-sm)"/>
+      <path d="M 150 0 L 0 0 0 150" fill="none" stroke="#A78BFA" stroke-width="1" stroke-opacity="0.28"/>
+    </pattern>
+  </defs>
+
+  <!-- Blueprint Background & Grid -->
+  <rect width="1200" height="900" fill="url(#bp-bg)"/>
+  <rect width="1200" height="900" fill="url(#bp-grid-lg)"/>
+  <circle cx="580" cy="440" r="460" fill="url(#bp-glow)"/>
+
+  <!-- Technical Outer Frame -->
+  <rect x="28" y="28" width="1144" height="844" rx="22" fill="none" stroke="url(#bp-rainbow)" stroke-width="2.5" stroke-opacity="0.72"/>
+  <rect x="40" y="40" width="1120" height="820" rx="16" fill="none" stroke="#C4B5FD" stroke-width="1" stroke-opacity="0.28"/>
+
+  <!-- Header Title Block -->
+  <g transform="translate(68, 72)">
+    <rect x="0" y="0" width="338" height="34" rx="17" fill="#2A1C5C" stroke="#FFD166" stroke-width="1.2"/>
+    <text x="18" y="22" fill="#FFD166" font-family="system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="1.4">DESIGNOVÝ VÝKRES • MODEL OLV-01</text>
+    <text x="0" y="78" fill="#FFFDF9" font-family="Georgia, serif" font-size="38" font-weight="700">Bellerwagen „Duhový Expres“</text>
+    <text x="0" y="108" fill="#CFC6EB" font-family="system-ui, sans-serif" font-size="18">Zakázková úprava německého čtyřkolového vozíku Bollerwagen pro víkendovou školku Olívie</text>
+  </g>
+
+  <!-- Corner Flying Unicorn Technical Sketch -->
+  <g transform="translate(895, 76)" opacity="0.95">
+    <rect x="0" y="0" width="235" height="142" rx="16" fill="#23174A" fill-opacity="0.82" stroke="#7DD3FC" stroke-width="1.2" stroke-dasharray="6 4"/>
+    <g transform="translate(46, 22)" stroke="#FDE68A" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Winged Unicorn Silhouette -->
+      <path d="M 38 72 C 42 50, 62 42, 86 44 C 102 46, 114 32, 122 20 C 128 24, 132 30, 140 32 L 146 37 C 138 44, 129 45, 123 48 C 120 64, 112 76, 98 80 L 106 98 M 82 78 L 78 98 M 52 75 L 44 96 M 42 70 C 26 70, 18 78, 12 88" fill="#FFFDF9" fill-opacity="0.12"/>
+      <!-- Horn -->
+      <path d="M 126 21 L 144 4" stroke="#FFD166" stroke-width="2.5"/>
+      <!-- Rainbow Wings -->
+      <path d="M 74 48 C 52 16, 20 12, 8 24 C 24 30, 42 40, 58 54" stroke="#FF4D8D" fill="#FF4D8D" fill-opacity="0.22"/>
+      <path d="M 70 50 C 48 26, 22 26, 12 36 C 28 40, 46 46, 62 56" stroke="#38BDF8" fill="#38BDF8" fill-opacity="0.22"/>
+    </g>
+    <text x="118" y="130" text-anchor="middle" fill="#7DD3FC" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1">AERODYNAMIKA JEDNOROŽCE</text>
+  </g>
+
+  <!-- Ground Baseline -->
+  <line x1="110" y1="676" x2="1090" y2="676" stroke="#7DD3FC" stroke-width="1.5" stroke-dasharray="10 6" stroke-opacity="0.55"/>
+
+  <!-- MAIN BELLERWAGEN SIDE BLUEPRINT -->
+  <g transform="translate(150, 225)">
+    <!-- Soft Rainbow Shadow -->
+    <ellipse cx="420" cy="454" rx="340" ry="20" fill="url(#bp-rainbow)" fill-opacity="0.2"/>
+
+    <!-- Canopy Poles -->
+    <line x1="145" y1="120" x2="145" y2="275" stroke="#E2DCF5" stroke-width="7" stroke-linecap="round"/>
+    <line x1="655" y1="120" x2="655" y2="275" stroke="#E2DCF5" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- Striped Rainbow UV Canopy -->
+    <path d="M 118 124 Q 400 18 682 124 L 668 158 Q 400 72 132 158 Z" fill="url(#bp-rainbow)" stroke="#FFFDF9" stroke-width="3"/>
+    <!-- Scalloped Edge & Fairy Lights -->
+    <path d="M 132 158 Q 170 174 208 152 Q 246 170 284 146 Q 322 164 360 140 Q 400 158 440 140 Q 478 164 516 146 Q 554 170 592 152 Q 630 174 668 158" fill="none" stroke="#FFFDF9" stroke-width="3"/>
+    <g fill="#FFE066">
+      <circle cx="170" cy="161" r="4.5"/><circle cx="246" cy="157" r="4.5"/><circle cx="322" cy="151" r="4.5"/>
+      <circle cx="400" cy="148" r="4.5"/><circle cx="478" cy="151" r="4.5"/><circle cx="554" cy="157" r="4.5"/><circle cx="630" cy="161" r="4.5"/>
+    </g>
+
+    <!-- Quilted Interior Cushions & 5-point Harness Indicators -->
+    <path d="M 158 242 L 642 242 L 642 292 L 158 292 Z" fill="#F472B6" fill-opacity="0.32" stroke="#F9A8D4" stroke-width="2"/>
+    <!-- Harness Straps -->
+    <g stroke="#FFD166" stroke-width="4" stroke-linecap="round" fill="none">
+      <path d="M 225 245 L 245 278 M 265 245 L 245 278"/>
+      <path d="M 355 245 L 375 278 M 395 245 L 375 278"/>
+      <path d="M 485 245 L 505 278 M 525 245 L 505 278"/>
+    </g>
+
+    <!-- Birch Wood Slatted Body -->
+    <polygon points="122,272 678,272 642,388 158,388" fill="url(#bp-wood)" stroke="#FFFDF9" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Horizontal & Vertical Slats -->
+    <line x1="138" y1="312" x2="662" y2="312" stroke="#B67E3F" stroke-width="2.5" stroke-opacity="0.65"/>
+    <line x1="148" y1="350" x2="652" y2="350" stroke="#B67E3F" stroke-width="2.5" stroke-opacity="0.65"/>
+    <line x1="255" y1="272" x2="262" y2="388" stroke="#B67E3F" stroke-width="3"/>
+    <line x1="400" y1="272" x2="400" y2="388" stroke="#B67E3F" stroke-width="3"/>
+    <line x1="545" y1="272" x2="538" y2="388" stroke="#B67E3F" stroke-width="3"/>
+
+    <!-- Side Organizer Pocket for Fruit & Binoculars -->
+    <rect x="278" y="294" width="104" height="72" rx="10" fill="#06D6A0" fill-opacity="0.88" stroke="#FFFDF9" stroke-width="2.5"/>
+    <circle cx="312" cy="294" r="13" fill="#FF4D8D" stroke="#FFFDF9" stroke-width="2"/>
+    <circle cx="348" cy="292" r="11" fill="#FFD166" stroke="#FFFDF9" stroke-width="2"/>
+    <text x="330" y="336" text-anchor="middle" fill="#110B28" font-family="system-ui, sans-serif" font-size="13" font-weight="800">SVAČINA</text>
+
+    <!-- Steel Chassis & Suspension -->
+    <rect x="190" y="388" width="420" height="16" rx="6" fill="#334155" stroke="#94A3B8" stroke-width="2"/>
+
+    <!-- Pull Handle / Tow Bar (Oj s brzdou) -->
+    <line x1="628" y1="396" x2="835" y2="270" stroke="url(#bp-wood-dark)" stroke-width="11" stroke-linecap="round"/>
+    <line x1="628" y1="396" x2="835" y2="270" stroke="#FFFDF9" stroke-width="2" stroke-opacity="0.5"/>
+    <rect x="822" y="250" width="42" height="22" rx="11" transform="rotate(-31 835 270)" fill="#FF4D8D" stroke="#FFFDF9" stroke-width="2.5"/>
+
+    <!-- Four Pneumatic Wheels (Front + Rear pair visible with depth) -->
+    <!-- Back shadow wheels -->
+    <circle cx="268" cy="408" r="46" fill="#1E293B" stroke="#64748B" stroke-width="4" opacity="0.65"/>
+    <circle cx="578" cy="408" r="46" fill="#1E293B" stroke="#64748B" stroke-width="4" opacity="0.65"/>
+    <!-- Front primary wheels -->
+    <g transform="translate(226, 412)">
+      <circle cx="0" cy="0" r="56" fill="#0F172A" stroke="#E2E8F0" stroke-width="4"/>
+      <circle cx="0" cy="0" r="35" fill="#FF4D8D" stroke="#FFFDF9" stroke-width="3"/>
+      <circle cx="0" cy="0" r="12" fill="#FFD166"/>
+      <line x1="-35" y1="0" x2="35" y2="0" stroke="#FFFDF9" stroke-width="2.5"/>
+      <line x1="0" y1="-35" x2="0" y2="35" stroke="#FFFDF9" stroke-width="2.5"/>
+    </g>
+    <g transform="translate(536, 412)">
+      <circle cx="0" cy="0" r="56" fill="#0F172A" stroke="#E2E8F0" stroke-width="4"/>
+      <circle cx="0" cy="0" r="35" fill="#38BDF8" stroke="#FFFDF9" stroke-width="3"/>
+      <circle cx="0" cy="0" r="12" fill="#FFD166"/>
+      <line x1="-35" y1="0" x2="35" y2="0" stroke="#FFFDF9" stroke-width="2.5"/>
+      <line x1="0" y1="-35" x2="0" y2="35" stroke="#FFFDF9" stroke-width="2.5"/>
+    </g>
+  </g>
+
+  <!-- Technical Callouts & Dimensions -->
+  <g font-family="system-ui, sans-serif" font-size="15" font-weight="700">
+    <!-- Width Dimension Line -->
+    <line x1="272" y1="736" x2="828" y2="736" stroke="#FFD166" stroke-width="2"/>
+    <line x1="272" y1="724" x2="272" y2="748" stroke="#FFD166" stroke-width="2"/>
+    <line x1="828" y1="724" x2="828" y2="748" stroke="#FFD166" stroke-width="2"/>
+    <rect x="445" y="718" width="210" height="34" rx="17" fill="#23174A" stroke="#FFD166" stroke-width="1.5"/>
+    <text x="550" y="740" text-anchor="middle" fill="#FFD166">125 cm březová korba</text>
+
+    <!-- Callout 1: Canopy -->
+    <path d="M 380 280 L 290 218 L 110 218" fill="none" stroke="#7DD3FC" stroke-width="2"/>
+    <circle cx="380" cy="280" r="6" fill="#FF4D8D" stroke="#FFFDF9" stroke-width="2"/>
+    <text x="110" y="208" fill="#FFFDF9">UV duhová stříška + LED světýlka</text>
+
+    <!-- Callout 2: Harnesses -->
+    <path d="M 525 480 L 525 406 L 780 406" fill="none" stroke="#7DD3FC" stroke-width="2"/>
+    <circle cx="525" cy="480" r="6" fill="#FFD166" stroke="#FFFDF9" stroke-width="2"/>
+    <text x="790" y="411" fill="#FFFDF9">4 sedačky • 5bodové pásy</text>
+
+    <!-- Callout 3: Steering & Brake -->
+    <path d="M 985 495 L 985 570 L 820 570" fill="none" stroke="#7DD3FC" stroke-width="2"/>
+    <circle cx="985" cy="495" r="6" fill="#06D6A0" stroke="#FFFDF9" stroke-width="2"/>
+    <text x="820" y="558" fill="#6EE7B7">360° přední náprava + ruční brzda</text>
+  </g>
+
+  <!-- Spec Footer Strip -->
+  <g transform="translate(68, 792)">
+    <rect x="0" y="0" width="252" height="52" rx="12" fill="#23174A" stroke="#C4B5FD" stroke-opacity="0.35"/>
+    <text x="18" y="22" fill="#CFC6EB" font-family="system-ui, sans-serif" font-size="12">NOSNOST &amp; POSÁDKA</text>
+    <text x="18" y="42" fill="#FFFDF9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Až 100 kg • 4 děti (2–7 let)</text>
+
+    <rect x="272" y="0" width="252" height="52" rx="12" fill="#23174A" stroke="#C4B5FD" stroke-opacity="0.35"/>
+    <text x="290" y="22" fill="#CFC6EB" font-family="system-ui, sans-serif" font-size="12">PODVOZEK</text>
+    <text x="290" y="42" fill="#FFFDF9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Nafukovací terénní kola 10"</text>
+
+    <rect x="544" y="0" width="252" height="52" rx="12" fill="#23174A" stroke="#C4B5FD" stroke-opacity="0.35"/>
+    <text x="562" y="22" fill="#CFC6EB" font-family="system-ui, sans-serif" font-size="12">MATERIÁL</text>
+    <text x="562" y="42" fill="#FFFDF9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">FSC březové dřevo &amp; bio bavlna</text>
+
+    <rect x="816" y="0" width="248" height="52" rx="12" fill="#23174A" stroke="#FFD166" stroke-opacity="0.5"/>
+    <text x="834" y="22" fill="#FFD166" font-family="system-ui, sans-serif" font-size="12">SCHVÁLENÍ KVALITY</text>
+    <text x="834" y="42" fill="#FFFDF9" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Norma EN 1888 + Olívie</text>
+  </g>
+</svg>

@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="cs" class="bg-[#FAF9FC] text-[#161129] antialiased selection:bg-violet-600/20">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OLIVÍKEND — Faktické detaily, dílna Bellerwagenu &amp; přihláška</title>
+  <meta name="description" content="Faktický přehled víkendové školky OLIVÍKEND: designové mockupy německého Bellerwagenu, interaktivní konfigurátor, program se společným vařením, bezpečnost, ceník a přihláška.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Instrument+Serif:ital@0;1&amp;family=Plus+Jakarta+Sans:wght@400..700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/styles/main.css">
+  <script type="module" src="./src/detaily.js"></script>
+</head>
+<body class="bg-[#FAF9FC] text-[#161129]">
+  <a class="skip-link" href="#main-content">Přeskočit na hlavní obsah</a>
+
+  <!-- Floating Centered Glass Pill Navigation -->
+  <header class="sticky top-3 z-50 px-3 sm:px-6">
+    <div class="mx-auto flex max-w-6xl items-center justify-between gap-2 rounded-full glass-light px-3 py-2 shadow-lg shadow-indigo-950/5 sm:px-5">
+      <div class="flex items-center gap-1.5 sm:gap-3">
+        <a href="./index.html" aria-label="Zpět na úvodní zážitek" class="inline-flex items-center gap-1.5 rounded-full border border-indigo-950/10 bg-white px-2.5 py-1.5 text-xs font-bold text-[#161129] transition hover:border-violet-500/40 hover:text-violet-700 whitespace-nowrap sm:px-3">
+          <i data-lucide="arrow-left" class="h-3.5 w-3.5"></i>
+          <span class="hidden sm:inline">Zážitek</span>
+        </a>
+        <a href="#top" class="flex items-center gap-1.5 sm:gap-2 text-decoration-none shrink-0" aria-label="OLIVÍKEND — návrat nahoru">
+          <span class="grid h-7 w-7 sm:h-8 sm:w-8 place-items-center rounded-full bg-gradient-to-tr from-[#FF4D8D] via-[#FFD166] to-[#38BDF8] p-0.5">
+            <span class="grid h-full w-full place-items-center rounded-full bg-[#161129]">
+              <i data-lucide="sparkles" class="h-3.5 w-3.5 text-[#FFD166]"></i>
+            </span>
+          </span>
+          <span class="font-display text-sm font-extrabold tracking-tight text-[#161129] sm:text-base">OLIVÍKEND</span>
+        </a>
+      </div>
+
+      <nav aria-label="Hlavní navigace detailů" class="hidden lg:block">
+        <ul class="flex items-center gap-6 text-xs font-semibold text-slate-600">
+          <li><a href="#bellerwagen" class="transition hover:text-violet-700">Bellerwagen</a></li>
+          <li><a href="#program" class="transition hover:text-violet-700">Program &amp; vaření</a></li>
+          <li><a href="#pribeh" class="transition hover:text-violet-700">Bezpečí</a></li>
+          <li><a href="#cenik" class="transition hover:text-violet-700">Ceník</a></li>
+          <li><a href="#prihlaska" class="transition hover:text-violet-700">Přihláška</a></li>
+        </ul>
+      </nav>
+
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <button type="button" id="motion-toggle" class="rounded-full border border-indigo-950/15 bg-white px-2.5 py-1.5 text-[11px] sm:px-3 sm:text-xs font-bold text-slate-700 transition hover:border-violet-500/40 hover:text-violet-700 cursor-pointer whitespace-nowrap">
+          <span id="motion-label">Pozastavit</span><span class="hidden sm:inline">&nbsp;pohyb</span>
+        </button>
+        <a href="#prihlaska" class="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-gradient-to-r from-[#FF4D8D] via-[#D946EF] to-[#7C3AED] px-4 py-2 text-xs font-bold text-white shadow-md shadow-fuchsia-500/20 transition hover:opacity-95 whitespace-nowrap">
+          <span>Přihlásit dítě</span>
+        </a>
+        <button type="button" class="grid h-8 w-8 sm:h-9 sm:w-9 place-items-center rounded-full border border-indigo-950/15 bg-white text-[#161129] lg:hidden cursor-pointer shrink-0" aria-label="Otevřít menu" command="show-modal" commandfor="mobile-nav" data-open-dialog="mobile-nav">
+          <i data-lucide="menu" class="h-4 w-4"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Crisp Architectural Overview Hero -->
+    <section id="top" class="border-b border-indigo-950/10 pt-10 pb-14 px-4 sm:px-8 sm:pt-14 sm:pb-20">
+      <div class="mx-auto grid max-w-6xl items-end gap-8 lg:grid-cols-12">
+        <div class="lg:col-span-8 space-y-4">
+          <div class="inline-flex items-center gap-2 rounded-full border border-violet-500/20 bg-violet-500/5 px-3.5 py-1 text-xs font-bold tracking-wider text-violet-800 uppercase">
+            <i data-lucide="shield-check" class="h-3.5 w-3.5 text-emerald-600"></i>
+            <span>Faktický přehled víkendové školky Olívie • Pro děti 2–7 let</span>
+          </div>
+          <h1 class="font-display text-4xl leading-[1.04] font-extrabold tracking-tight text-[#161129] sm:text-6xl">
+            Vše o víkendech v <span class="font-serif italic font-normal holo-text-light-bg">OLIVÍKENDU</span> na jednom místě.
+          </h1>
+          <p class="max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            Technické parametry německých čtyřkolových Bellerwagenů, přesný rozpis sobotního a nedělního programu se společným vařením, bezpečnostní standardy, ceník a okamžitá online rezervace místa.
+          </p>
+        </div>
+
+        <div class="lg:col-span-4">
+          <div class="grid grid-cols-2 gap-3 rounded-3xl border border-indigo-950/10 bg-white p-4 shadow-sm">
+            <div class="rounded-2xl bg-[#FAF9FC] p-3">
+              <div class="text-xs font-semibold text-slate-500">Nejbližší termín</div>
+              <div class="mt-0.5 font-display text-base font-extrabold text-violet-700">12.–13. 12.</div>
+              <div class="text-[11px] font-medium text-emerald-700">Zbývají 3 místa</div>
+            </div>
+            <div class="rounded-2xl bg-[#FAF9FC] p-3">
+              <div class="text-xs font-semibold text-slate-500">Poměr péče</div>
+              <div class="mt-0.5 font-display text-base font-extrabold text-[#161129]">1 : 3</div>
+              <div class="text-[11px] font-medium text-slate-500">Max. 12 dětí</div>
+            </div>
+            <div class="rounded-2xl bg-[#FAF9FC] p-3">
+              <div class="text-xs font-semibold text-slate-500">Vozový park</div>
+              <div class="mt-0.5 font-display text-base font-extrabold text-[#161129]">4 vozíky</div>
+              <div class="text-[11px] font-medium text-slate-500">Německý Bellerwagen</div>
+            </div>
+            <div class="rounded-2xl bg-[#FAF9FC] p-3">
+              <div class="text-xs font-semibold text-slate-500">Otevírací doba</div>
+              <div class="mt-0.5 font-display text-base font-extrabold text-[#161129]">8:30–18:00</div>
+              <div class="text-[11px] font-medium text-slate-500">So + Ne (+ noc)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DARK STUDIO SHOWCASE: Bellerwagen Mockups, Hotspots & Interactive SVG Builder -->
+    <section id="bellerwagen" class="relative overflow-hidden bg-[#090711] py-20 px-4 text-[#FFFDF9] sm:px-8 sm:py-24">
+      <div class="pointer-events-none absolute inset-0" style="background: radial-gradient(circle at 18% 15%, rgba(217, 70, 239, 0.2), transparent 45%), radial-gradient(circle at 82% 25%, rgba(56, 189, 248, 0.16), transparent 45%);" aria-hidden="true"></div>
+
+      <div class="relative z-10 mx-auto max-w-6xl space-y-12">
+        <div class="max-w-3xl space-y-4">
+          <span class="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3.5 py-1 text-xs font-bold tracking-wider text-amber-300 uppercase">
+            <i data-lucide="compass" class="h-3.5 w-3.5"></i>
+            <span>Designové mockupy • Německý Bellerwagen</span>
+          </span>
+          <h2 class="font-display text-3xl leading-[1.08] font-extrabold sm:text-5xl">
+            Výlety v německém <span class="font-serif italic font-normal holo-text">Bellerwagenu</span>
+          </h2>
+          <p class="text-base leading-relaxed text-purple-100/80 sm:text-lg">
+            Tradiční německý čtyřkolový vozík <em>Bollerwagen</em>, kterému u nás s Olívií říkáme <strong>Bellerwagen</strong>. Děti sedí bezpečně vedle sebe jako v kouzelném kočáře, takže bez únavy zvládnou i celodenní expedice za létajícími jednorožci.
+          </p>
+        </div>
+
+        <!-- Part A: Interactive Photo Mockup + 5 Hotspots -->
+        <div class="grid gap-6 lg:grid-cols-12">
+          <div class="lg:col-span-8 rounded-[2rem] holo-border p-2 shadow-2xl">
+            <div class="relative overflow-hidden rounded-[1.5rem]">
+              <img
+                src="./assets/images/expedition-forest-unicorns.jpg"
+                width="1200"
+                height="896"
+                loading="lazy"
+                decoding="async"
+                alt="Čtyři usměvavé malé děti jedoucí lesní cestou v dřevěném čtyřkolovém Bellerwagenu s duhovou stříškou a praporky, zatímco kolem kapradin poletují drobní bílí okřídlení jednorožci."
+                class="aspect-[4/3] w-full object-cover"
+              >
+              <button type="button" class="hotspot-pin grid h-9 w-9 place-items-center rounded-full border-2 border-white bg-gradient-to-br from-[#FF4D8D] to-[#7C3AED] font-display text-sm font-extrabold text-white shadow-lg cursor-pointer" style="left: 41%; top: 37%;" data-hotspot="0" aria-pressed="true" aria-label="Detail 1: Duhová UV stříška a vlající stuhy">1</button>
+              <button type="button" class="hotspot-pin grid h-9 w-9 place-items-center rounded-full border-2 border-white bg-gradient-to-br from-[#FF4D8D] to-[#7C3AED] font-display text-sm font-extrabold text-white shadow-lg cursor-pointer" style="left: 38%; top: 58%;" data-hotspot="1" aria-pressed="false" aria-label="Detail 2: Polstrované sezení a 5bodové pásy">2</button>
+              <button type="button" class="hotspot-pin grid h-9 w-9 place-items-center rounded-full border-2 border-white bg-gradient-to-br from-[#FF4D8D] to-[#7C3AED] font-display text-sm font-extrabold text-white shadow-lg cursor-pointer" style="left: 40%; top: 79%;" data-hotspot="2" aria-pressed="false" aria-label="Detail 3: Terénní nafukovací kola">3</button>
+              <button type="button" class="hotspot-pin grid h-9 w-9 place-items-center rounded-full border-2 border-white bg-gradient-to-br from-[#FF4D8D] to-[#7C3AED] font-display text-sm font-extrabold text-white shadow-lg cursor-pointer" style="left: 48%; top: 68%;" data-hotspot="3" aria-pressed="false" aria-label="Detail 4: Březová korba a tajná přihrádka na svačiny">4</button>
+              <button type="button" class="hotspot-pin grid h-9 w-9 place-items-center rounded-full border-2 border-white bg-gradient-to-br from-[#FF4D8D] to-[#7C3AED] font-display text-sm font-extrabold text-white shadow-lg cursor-pointer" style="left: 59%; top: 82%;" data-hotspot="4" aria-pressed="false" aria-label="Detail 5: Ergonomická tažná oj s ruční brzdou">5</button>
+            </div>
+          </div>
+
+          <aside class="lg:col-span-4 flex flex-col justify-between gap-6 rounded-[2rem] glass-dark p-6">
+            <div>
+              <div class="text-xs font-bold tracking-widest text-amber-300 uppercase">Mockup #1 • Expedice v akci</div>
+              <div class="mt-4 flex flex-wrap gap-1.5" role="group" aria-label="Výběr detailu vozíku">
+                <button type="button" class="hotspot-chip rounded-full border border-amber-300 bg-amber-300 px-3 py-1 text-xs font-bold text-[#090711] cursor-pointer" data-hotspot="0" aria-pressed="true">1. Stříška</button>
+                <button type="button" class="hotspot-chip rounded-full border border-white/20 bg-white/5 px-3 py-1 text-xs font-bold text-purple-100 cursor-pointer" data-hotspot="1" aria-pressed="false">2. Pásy</button>
+                <button type="button" class="hotspot-chip rounded-full border border-white/20 bg-white/5 px-3 py-1 text-xs font-bold text-purple-100 cursor-pointer" data-hotspot="2" aria-pressed="false">3. Kola</button>
+                <button type="button" class="hotspot-chip rounded-full border border-white/20 bg-white/5 px-3 py-1 text-xs font-bold text-purple-100 cursor-pointer" data-hotspot="3" aria-pressed="false">4. Svačiny</button>
+                <button type="button" class="hotspot-chip rounded-full border border-white/20 bg-white/5 px-3 py-1 text-xs font-bold text-purple-100 cursor-pointer" data-hotspot="4" aria-pressed="false">5. Brzda</button>
+              </div>
+
+              <div class="mt-5 rounded-2xl border border-white/10 bg-white/5 p-5" aria-live="polite">
+                <h3 id="hotspot-title" class="font-display text-lg font-bold text-amber-300">1. Duhová UV stříška &amp; vlající stuhy</h3>
+                <p id="hotspot-desc" class="mt-2 text-sm leading-relaxed text-purple-100/80">
+                  Odnímatelná plátěná klenba s UV 50+ filtrem a nepromokavou úpravou chrání posádku před ostrým sluncem i jarním mžikem. Barevné stuhy dětem ukazují směr větru při pátrání po jednorožcích.
+                </p>
+                <span id="hotspot-spec" class="mt-3 inline-block rounded-full bg-emerald-400/15 px-3 py-1 text-xs font-bold text-emerald-300">
+                  Výška stříšky: 112 cm • Nepromokavá bio bavlna
+                </span>
+              </div>
+            </div>
+
+            <button type="button" class="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/20 bg-white/10 px-5 py-3 text-sm font-bold text-white transition hover:border-amber-300 hover:bg-white/15 cursor-pointer" data-open-mockup="forest">
+              <i data-lucide="maximize-2" class="h-4 w-4"></i>
+              <span>Zvětšit fotomockup expedice</span>
+            </button>
+          </aside>
+        </div>
+
+        <!-- 3 Design Mockup Cards -->
+        <div class="grid gap-6 md:grid-cols-3">
+          <article class="flex flex-col justify-between gap-4 rounded-3xl glass-dark p-4">
+            <div class="space-y-3">
+              <div class="relative overflow-hidden rounded-2xl">
+                <img src="./assets/images/bellerwagen-blueprint-mockup.svg" width="1200" height="900" loading="lazy" alt="Technicko-pohádkový designový blueprint vozíku Bellerwagen Duhový Expres." class="aspect-[4/3] w-full object-cover">
+                <span class="absolute top-3 left-3 rounded-full bg-[#090711]/85 px-3 py-1 text-[11px] font-bold text-amber-300">Mockup #2 • Blueprint</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-white">Technický výkres „Duhový Expres“</h3>
+              <p class="text-xs leading-relaxed text-purple-100/75">FSC březová korba, kapsa na dalekohledy a čerstvé ovoce, odpružené nápravy a lehký sklon pro pohodlný rozhled 4 dětí.</p>
+            </div>
+            <button type="button" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2.5 text-xs font-bold text-white transition hover:border-amber-300 hover:bg-white/15 cursor-pointer" data-open-mockup="blueprint">
+              <i data-lucide="maximize-2" class="h-3.5 w-3.5"></i>
+              <span>Zvětšit designový mockup</span>
+            </button>
+          </article>
+
+          <article class="flex flex-col justify-between gap-4 rounded-3xl glass-dark p-4">
+            <div class="space-y-3">
+              <div class="relative overflow-hidden rounded-2xl">
+                <img src="./assets/images/expedition-cloud-picnic.svg" width="1200" height="900" loading="lazy" alt="Výletní mockup Duhový piknik pod oblaky s Bellerwagenem a létajícím jednorožcem." class="aspect-[4/3] w-full object-cover">
+                <span class="absolute top-3 left-3 rounded-full bg-[#090711]/85 px-3 py-1 text-[11px] font-bold text-sky-300">Mockup #3 • Výletní scéna</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-white">Expedice „Duhový piknik pod oblaky“</h3>
+              <p class="text-xs leading-relaxed text-purple-100/75">Nedělní okruh na vyhlídkovou louku. Vozík zaparkujeme u deky s borůvkami a pouštíme obří duhové bubliny k oblakům.</p>
+            </div>
+            <button type="button" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2.5 text-xs font-bold text-white transition hover:border-sky-300 hover:bg-white/15 cursor-pointer" data-open-mockup="picnic">
+              <i data-lucide="maximize-2" class="h-3.5 w-3.5"></i>
+              <span>Zvětšit designový mockup</span>
+            </button>
+          </article>
+
+          <article class="flex flex-col justify-between gap-4 rounded-3xl glass-dark p-4">
+            <div class="space-y-3">
+              <div class="relative overflow-hidden rounded-2xl">
+                <img src="./assets/images/cooking-unicorn-kitchen.svg" width="1200" height="900" loading="lazy" alt="Společné vaření duhových borůvkových lívanečků v kuchyňce Olívie." class="aspect-[4/3] w-full object-cover">
+                <span class="absolute top-3 left-3 rounded-full bg-[#090711]/85 px-3 py-1 text-[11px] font-bold text-pink-300">Mockup #4 • Kuchyňka</span>
+              </div>
+              <h3 class="font-display text-lg font-bold text-white">Společné vaření duhových lívanečků</h3>
+              <p class="text-xs leading-relaxed text-purple-100/75">Po návratu z Bellerwagenu oblékáme zástěrky, šleháme bio těsto a zdobíme lívanečky čerstvými borůvkami a jahodami.</p>
+            </div>
+            <button type="button" class="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-2.5 text-xs font-bold text-white transition hover:border-pink-300 hover:bg-white/15 cursor-pointer" data-open-mockup="cooking">
+              <i data-lucide="maximize-2" class="h-3.5 w-3.5"></i>
+              <span>Zvětšit designový mockup</span>
+            </button>
+          </article>
+        </div>
+
+        <!-- Part B: Interactive SVG Bellerwagen Builder -->
+        <div id="bellerwagen-dilna" class="rounded-[2.25rem] holo-border p-6 shadow-2xl sm:p-10">
+          <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-bold text-amber-300 uppercase">
+                <i data-lucide="wand-2" class="h-3.5 w-3.5"></i>
+                <span>Interaktivní dílna Olívie</span>
+              </span>
+              <h3 class="mt-2 font-display text-2xl font-bold text-white sm:text-3xl">Navrhni si vlastní Bellerwagen na výlet!</h3>
+              <p class="mt-1 text-sm text-purple-100/75">Vyberte s dítětem styl vozíku, kouzelnou výbavu, posádku a vyrazte na zkušební jízdu.</p>
+            </div>
+            <span id="builder-summary-pill" class="rounded-full bg-emerald-400/15 px-4 py-1.5 text-xs font-bold text-emerald-300">
+              Styl: Duhový Expres • Posádka: 3 děti
+            </span>
+          </div>
+
+          <div class="grid items-center gap-8 lg:grid-cols-12">
+            <div id="bellerwagen-stage" class="bellerwagen-stage lg:col-span-7 rounded-2xl border border-white/15 bg-white/[0.04] p-4">
+              <svg id="bellerwagen-svg" viewBox="0 0 640 380" class="h-auto w-full" role="img" aria-labelledby="svg-builder-title">
+                <title id="svg-builder-title">Interaktivní náhled navrženého vozíku Bellerwagen</title>
+                <defs>
+                  <linearGradient id="svg-rainbow-arc" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#FF4D8D"/>
+                    <stop offset="25%" stop-color="#FFD166"/>
+                    <stop offset="50%" stop-color="#06D6A0"/>
+                    <stop offset="75%" stop-color="#38BDF8"/>
+                    <stop offset="100%" stop-color="#A855F7"/>
+                  </linearGradient>
+                  <linearGradient id="svg-canopy-grad" x1="0" y1="0" x2="1" y2="0">
+                    <stop id="canopy-stop-1" offset="0%" stop-color="#FF4D8D"/>
+                    <stop id="canopy-stop-2" offset="50%" stop-color="#FFD166"/>
+                    <stop id="canopy-stop-3" offset="100%" stop-color="#38BDF8"/>
+                  </linearGradient>
+                </defs>
+
+                <circle cx="520" cy="70" r="34" fill="#FFD166" fill-opacity="0.28"/>
+                <path d="M 65 92 Q 74 68 100 70 Q 116 50 144 60 Q 170 55 180 78 Q 202 80 202 98 L 76 98 Z" fill="#FFFFFF" fill-opacity="0.16"/>
+                <path d="M 0 315 Q 180 285 360 312 T 640 300 L 640 380 L 0 380 Z" fill="#06D6A0" fill-opacity="0.22"/>
+                <line x1="40" y1="322" x2="600" y2="322" stroke="#6EE7B7" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="10 8"/>
+
+                <g id="layer-sparkles">
+                  <path d="M 88 290 L 93 299 L 102 304 L 93 309 L 88 318 L 83 309 L 74 304 L 83 299 Z" fill="#FFD166"/>
+                  <circle cx="60" cy="276" r="5" fill="#FF4D8D"/>
+                  <circle cx="42" cy="306" r="4" fill="#38BDF8"/>
+                  <circle cx="114" cy="264" r="4" fill="#6EE7B7"/>
+                </g>
+
+                <g id="layer-bubbles" hidden>
+                  <rect x="165" y="182" width="14" height="38" rx="6" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2"/>
+                  <circle class="svg-bubble" cx="152" cy="146" r="14" fill="#FF4D8D" fill-opacity="0.32" stroke="#FFFFFF" stroke-width="2"/>
+                  <circle class="svg-bubble" cx="128" cy="112" r="18" fill="#38BDF8" fill-opacity="0.32" stroke="#FFFFFF" stroke-width="2"/>
+                  <circle class="svg-bubble" cx="164" cy="84" r="10" fill="#FFD166" fill-opacity="0.38" stroke="#FFFFFF" stroke-width="1.8"/>
+                </g>
+
+                <g id="layer-unicorn" transform="translate(385, 22)">
+                  <path d="M 38 66 C 44 42, 70 36, 96 38 C 110 39, 120 26, 128 15 C 134 18, 138 24, 145 26 L 150 32 C 142 38, 134 39, 128 42 C 126 58, 118 68, 104 72 L 112 90 L 102 92 L 92 73 C 79 74, 67 73, 58 70 L 50 92 L 40 90 L 46 70 C 32 71, 20 79, 12 90 C 16 74, 26 66, 38 66 Z" fill="#FFFDF9" stroke="#E2E8F0" stroke-width="2"/>
+                  <polygon points="131,15 151,-2 137,21" fill="#FFD166"/>
+                  <path d="M 85 41 C 68 8, 30 4, 16 18 C 32 25, 52 34, 72 48 Z" fill="url(#svg-rainbow-arc)" fill-opacity="0.82" stroke="#FFFFFF" stroke-width="1.5"/>
+                  <path d="M 36 66 C 20 64, 10 73, 4 84" stroke="url(#svg-rainbow-arc)" stroke-width="6" stroke-linecap="round" fill="none"/>
+                </g>
+
+                <g id="wagon-body-group">
+                  <g id="layer-wings">
+                    <path d="M 218 228 C 172 182, 120 186, 108 214 C 136 226, 174 238, 212 254 Z" fill="url(#svg-rainbow-arc)" fill-opacity="0.82" stroke="#FFFFFF" stroke-width="2"/>
+                    <path d="M 214 236 C 178 206, 140 212, 128 232 C 154 240, 182 248, 212 258 Z" fill="#FFFFFF" fill-opacity="0.45"/>
+                  </g>
+
+                  <line x1="194" y1="126" x2="194" y2="215" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round"/>
+                  <line x1="426" y1="126" x2="426" y2="215" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round"/>
+
+                  <g id="crew-1">
+                    <circle cx="228" cy="192" r="16" fill="#FDBA74"/>
+                    <path d="M 213 187 Q 228 170 243 187" fill="#78350F"/>
+                    <rect x="213" y="208" width="30" height="24" rx="8" fill="#FF4D8D"/>
+                  </g>
+                  <g id="crew-2">
+                    <circle cx="282" cy="190" r="16" fill="#FED7AA"/>
+                    <path d="M 267 185 Q 282 168 297 185" fill="#D97706"/>
+                    <rect x="267" y="206" width="30" height="26" rx="8" fill="#38BDF8"/>
+                  </g>
+                  <g id="crew-3">
+                    <circle cx="336" cy="192" r="16" fill="#FDBA74"/>
+                    <path d="M 321 187 Q 336 170 351 187" fill="#4C1D95"/>
+                    <rect x="321" y="208" width="30" height="24" rx="8" fill="#06D6A0"/>
+                  </g>
+                  <g id="crew-4" hidden>
+                    <circle cx="390" cy="190" r="16" fill="#FED7AA"/>
+                    <path d="M 375 185 Q 390 168 405 185" fill="#92400E"/>
+                    <rect x="375" y="206" width="30" height="26" rx="8" fill="#A855F7"/>
+                  </g>
+
+                  <path id="svg-canopy" d="M 176 128 Q 310 70 444 128 L 434 148 Q 310 98 186 148 Z" fill="url(#svg-canopy-grad)" stroke="#FFFFFF" stroke-width="2.5"/>
+
+                  <polygon id="svg-wagon-box" points="180,214 440,214 422,282 198,282" fill="#F4CE98" stroke="#FFFDF9" stroke-width="2.8" stroke-linejoin="round"/>
+                  <line x1="188" y1="246" x2="432" y2="246" stroke="#A66D31" stroke-width="2.2" stroke-opacity="0.65"/>
+                  <line x1="258" y1="214" x2="262" y2="282" stroke="#A66D31" stroke-width="2.5"/>
+                  <line x1="362" y1="214" x2="358" y2="282" stroke="#A66D31" stroke-width="2.5"/>
+
+                  <line x1="422" y1="274" x2="546" y2="218" stroke="#E2A86B" stroke-width="8" stroke-linecap="round"/>
+                  <rect x="536" y="208" width="26" height="14" rx="7" transform="rotate(-24 546 218)" fill="#FF4D8D" stroke="#FFFFFF" stroke-width="2"/>
+                </g>
+
+                <circle cx="252" cy="296" r="28" fill="#1E293B" stroke="#64748B" stroke-width="3" opacity="0.65"/>
+                <circle cx="406" cy="296" r="28" fill="#1E293B" stroke="#64748B" stroke-width="3" opacity="0.65"/>
+
+                <g class="svg-wheel-spin" transform="translate(226, 298)">
+                  <circle cx="0" cy="0" r="32" fill="#0F172A" stroke="#F8FAFC" stroke-width="3"/>
+                  <circle id="svg-wheel-hub-1" cx="0" cy="0" r="19" fill="#FF4D8D" stroke="#FFFFFF" stroke-width="2"/>
+                  <line x1="-19" y1="0" x2="19" y2="0" stroke="#FFFFFF" stroke-width="2"/>
+                  <line x1="0" y1="-19" x2="0" y2="19" stroke="#FFFFFF" stroke-width="2"/>
+                  <circle cx="0" cy="0" r="6" fill="#FFD166"/>
+                </g>
+
+                <g class="svg-wheel-spin" transform="translate(384, 298)">
+                  <circle cx="0" cy="0" r="32" fill="#0F172A" stroke="#F8FAFC" stroke-width="3"/>
+                  <circle id="svg-wheel-hub-2" cx="0" cy="0" r="19" fill="#38BDF8" stroke="#FFFFFF" stroke-width="2"/>
+                  <line x1="-19" y1="0" x2="19" y2="0" stroke="#FFFFFF" stroke-width="2"/>
+                  <line x1="0" y1="-19" x2="0" y2="19" stroke="#FFFFFF" stroke-width="2"/>
+                  <circle cx="0" cy="0" r="6" fill="#FFD166"/>
+                </g>
+              </svg>
+              <div id="stage-status-pill" class="mt-2 min-h-6 text-center text-xs font-bold text-amber-300" aria-live="polite">
+                Připraveno k vyjetí — vyzkoušejte zkušební jízdu!
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-5">
+              <div>
+                <span class="mb-2 block text-xs font-bold tracking-wider text-purple-200 uppercase">1. Barevný styl Bellerwagenu</span>
+                <div class="grid grid-cols-2 gap-2" role="group" aria-label="Barevný styl Bellerwagenu">
+                  <button type="button" class="theme-btn flex items-center gap-2 rounded-xl border border-amber-300 bg-amber-300/15 px-3 py-2.5 text-left text-xs font-bold text-white cursor-pointer" data-theme="rainbow" aria-pressed="true">
+                    <span class="h-4 w-4 shrink-0 rounded-full border-2 border-white" style="background: linear-gradient(135deg, #FF4D8D, #FFD166, #38BDF8);"></span>
+                    <span>Duhový Expres</span>
+                  </button>
+                  <button type="button" class="theme-btn flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-3 py-2.5 text-left text-xs font-bold text-white cursor-pointer" data-theme="lavender" aria-pressed="false">
+                    <span class="h-4 w-4 shrink-0 rounded-full border-2 border-white" style="background: linear-gradient(135deg, #A855F7, #F472B6);"></span>
+                    <span>Létající Levandule</span>
+                  </button>
+                  <button type="button" class="theme-btn flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-3 py-2.5 text-left text-xs font-bold text-white cursor-pointer" data-theme="mint" aria-pressed="false">
+                    <span class="h-4 w-4 shrink-0 rounded-full border-2 border-white" style="background: linear-gradient(135deg, #06D6A0, #38BDF8);"></span>
+                    <span>Kouzelná Máta</span>
+                  </button>
+                  <button type="button" class="theme-btn flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-3 py-2.5 text-left text-xs font-bold text-white cursor-pointer" data-theme="gold" aria-pressed="false">
+                    <span class="h-4 w-4 shrink-0 rounded-full border-2 border-white" style="background: linear-gradient(135deg, #FFD166, #FF9F1C);"></span>
+                    <span>Zlatý Jednorožec</span>
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <span class="mb-2 block text-xs font-bold tracking-wider text-purple-200 uppercase">2. Kouzelná výbava vozíku</span>
+                <div class="grid grid-cols-2 gap-2">
+                  <label class="flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs font-semibold text-white cursor-pointer">
+                    <input type="checkbox" data-layer="layer-unicorn" class="h-4 w-4 accent-emerald-400" checked>
+                    <span>Létající jednorožec</span>
+                  </label>
+                  <label class="flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs font-semibold text-white cursor-pointer">
+                    <input type="checkbox" data-layer="layer-wings" class="h-4 w-4 accent-emerald-400" checked>
+                    <span>Duhová křídla</span>
+                  </label>
+                  <label class="flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs font-semibold text-white cursor-pointer">
+                    <input type="checkbox" data-layer="layer-bubbles" class="h-4 w-4 accent-emerald-400">
+                    <span>Bublifukový komín</span>
+                  </label>
+                  <label class="flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-3 py-2 text-xs font-semibold text-white cursor-pointer">
+                    <input type="checkbox" data-layer="layer-sparkles" class="h-4 w-4 accent-emerald-400" checked>
+                    <span>Hvězdná stopa</span>
+                  </label>
+                </div>
+              </div>
+
+              <div>
+                <span class="mb-2 block text-xs font-bold tracking-wider text-purple-200 uppercase">3. Počet dětí v posádce</span>
+                <div class="grid grid-cols-4 gap-2" role="group" aria-label="Počet dětí v posádce">
+                  <button type="button" class="crew-btn rounded-xl border border-white/15 bg-white/5 py-2 text-xs font-bold text-white cursor-pointer" data-crew="1" aria-pressed="false">1 dítě</button>
+                  <button type="button" class="crew-btn rounded-xl border border-white/15 bg-white/5 py-2 text-xs font-bold text-white cursor-pointer" data-crew="2" aria-pressed="false">2 děti</button>
+                  <button type="button" class="crew-btn rounded-xl border border-emerald-400 bg-emerald-400 py-2 text-xs font-bold text-[#090711] cursor-pointer" data-crew="3" aria-pressed="true">3 děti</button>
+                  <button type="button" class="crew-btn rounded-xl border border-white/15 bg-white/5 py-2 text-xs font-bold text-white cursor-pointer" data-crew="4" aria-pressed="false">4 děti</button>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-1">
+                <button type="button" id="test-ride-btn" class="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#FF4D8D] via-[#D946EF] to-[#7C3AED] px-5 py-3 text-sm font-bold text-white shadow-lg shadow-fuchsia-500/25 cursor-pointer">
+                  <i data-lucide="play" class="h-4 w-4"></i>
+                  <span>Vyrazit na zkušební jízdu!</span>
+                </button>
+                <button type="button" id="apply-wagon-btn" class="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/20 cursor-pointer">
+                  <span>Použít v přihlášce</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekend Schedule & Cooking Together (#program) -->
+    <section id="program" class="border-b border-indigo-950/10 py-20 px-4 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-6xl">
+        <div class="max-w-2xl space-y-3">
+          <span class="inline-flex items-center gap-2 rounded-full border border-violet-500/20 bg-violet-500/5 px-3 py-1 text-xs font-bold tracking-wider text-violet-800 uppercase">
+            <i data-lucide="clock" class="h-3.5 w-3.5"></i>
+            <span>Rytmus víkendového dne</span>
+          </span>
+          <h2 class="font-display text-3xl font-extrabold tracking-tight text-[#161129] sm:text-5xl">
+            Program &amp; <span class="font-serif italic font-normal holo-text-light-bg">společné vaření</span>
+          </h2>
+          <p class="text-base text-slate-600">
+            Každý víkend má jasný a klidný rytmus: dopolední expedice Bellerwagenem, společné vaření z čerstvých surovin, odpočinek i odpolední tvoření.
+          </p>
+        </div>
+
+        <div class="mt-8 flex flex-wrap gap-3" role="tablist" aria-label="Výběr dne víkendového programu">
+          <button type="button" class="tab-btn rounded-full bg-gradient-to-r from-[#FF4D8D] via-[#D946EF] to-[#7C3AED] px-5 py-2.5 text-sm font-bold text-white shadow-md cursor-pointer" role="tab" id="tab-saturday" aria-selected="true" aria-controls="panel-saturday">
+            Sobota — Den Bellerwagen výletů
+          </button>
+          <button type="button" class="tab-btn rounded-full border border-indigo-950/15 bg-white px-5 py-2.5 text-sm font-bold text-slate-700 cursor-pointer" role="tab" id="tab-sunday" aria-selected="false" aria-controls="panel-sunday" tabindex="-1">
+            Neděle — Jednorožci &amp; společné pečení
+          </button>
+        </div>
+
+        <div class="mt-8 grid gap-8 lg:grid-cols-12">
+          <div class="lg:col-span-8">
+            <div id="panel-saturday" class="tab-panel" role="tabpanel" aria-labelledby="tab-saturday">
+              <ol class="divide-y divide-indigo-950/10 rounded-3xl border border-indigo-950/10 bg-white">
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">8:30</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Duhové přivítání &amp; teplé kakao</h3>
+                    <p class="mt-1 text-sm text-slate-600">Předání dětí u duhové brány, výběr plyšového parťáka do Bellerwagenu a čerstvé ovoce.</p>
+                  </div>
+                </li>
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">9:30</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Dopolední Bellerwagen expedice</h3>
+                    <p class="mt-1 text-sm text-slate-600">Nasedáme do čtyřkolových vozíků a vyrážíme do parku Stromovka nebo Divoké Šárky hledat stopy jednorožců.</p>
+                  </div>
+                </li>
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">11:45</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Společné vaření v kuchyňce Olívie</h3>
+                    <p class="mt-1 text-sm text-slate-600">Děti si obléknou zástěrky, zdobí krémovou polévku a chystají ovocné špízy k obědu. První fotky míří k rodičům.</p>
+                  </div>
+                </li>
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">13:00</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Klidová pohádka pod světelnou oblohou</h3>
+                    <p class="mt-1 text-sm text-slate-600">Odpočinek na měkkých matracích — menší děti spí, starší poslouchají příběhy o létajících jednorožcích.</p>
+                  </div>
+                </li>
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">15:00</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Odpolední okruh Bellerwagenem &amp; bublifukový piknik</h3>
+                    <p class="mt-1 text-sm text-slate-600">Druhá projížďka na slunnou louku, obří duhové bubliny a zdravá odpolední svačinka.</p>
+                  </div>
+                </li>
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">17:30</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Předání rodičům &amp; razítko do pasu</h3>
+                    <p class="mt-1 text-sm text-slate-600">Vyzvednutí do 18:00 s novým razítkem v Duhovém pasu objevitele.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <div id="panel-sunday" class="tab-panel" role="tabpanel" aria-labelledby="tab-sunday" hidden>
+              <ol class="divide-y divide-indigo-950/10 rounded-3xl border border-indigo-950/10 bg-white">
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">8:30</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Nedělní pečení borůvkových duhových lívanečků</h3>
+                    <p class="mt-1 text-sm text-slate-600">Společně šleháme bio těsto, vykrajujeme jednorožčí tvary a zdobíme borůvkami a jahodami.</p>
+                  </div>
+                </li>
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">9:45</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Výprava do Údolí létajících jednorožců</h3>
+                    <p class="mt-1 text-sm text-slate-600">Nedělní trasa lesoparkem v Bellerwagenu s dětskými dalekohledy a sbíráním lesních pokladů.</p>
+                  </div>
+                </li>
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">12:15</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Nedělní oběd u dlouhého stolu</h3>
+                    <p class="mt-1 text-sm text-slate-600">Rodinná atmosféra, pečený losos nebo zeleninové kuličky s bylinkovou bramborovou kaší.</p>
+                  </div>
+                </li>
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">13:15</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Hvězdný odpočinek</h3>
+                    <p class="mt-1 text-sm text-slate-600">Klidové čtení a tichá hudba pod dřevěnými oblouky ateliéru.</p>
+                  </div>
+                </li>
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">15:00</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Duhová dílna Olívie</h3>
+                    <p class="mt-1 text-sm text-slate-600">Výroba vlastních duhových křídel, malování na dřevěné medaile a odpolední ovocná svačina.</p>
+                  </div>
+                </li>
+                <li class="grid grid-cols-[76px_1fr] gap-4 p-5">
+                  <span class="font-display text-base font-extrabold text-violet-700">17:30</span>
+                  <div>
+                    <h3 class="font-display text-base font-bold text-[#161129]">Duhové rozloučení do 18:00</h3>
+                    <p class="mt-1 text-sm text-slate-600">Předání výtvorů z dílny i upečených sušenek domů pro rodiče.</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <aside class="lg:col-span-4 space-y-5">
+            <div class="rounded-3xl bg-[#090711] p-6 text-white shadow-xl">
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-bold text-amber-300">
+                <i data-lucide="moon-star" class="h-3.5 w-3.5"></i>
+                <span>Pro děti 4–7 let</span>
+              </span>
+              <h3 class="mt-3 font-display text-xl font-bold">Večerní přespání pod hvězdami</h3>
+              <p class="mt-2 text-sm leading-relaxed text-purple-100/80">
+                Ze soboty na neděli proměníme ateliér v hvězdnou ložnici. Pyžamové čtení s baterkou pod baldachýnem a ráno společné pečení lívanečků.
+              </p>
+              <a href="#prihlaska" class="mt-4 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-bold text-white transition hover:bg-white/20">
+                <span>Rezervovat s přespáním</span>
+                <i data-lucide="arrow-right" class="h-3.5 w-3.5"></i>
+              </a>
+            </div>
+
+            <div class="rounded-3xl border border-indigo-950/10 bg-white p-6">
+              <div class="flex items-center gap-2 text-sm font-bold text-[#161129]">
+                <i data-lucide="utensils" class="h-4 w-4 text-violet-700"></i>
+                <span>Jídelníček malých jednorožců</span>
+              </div>
+              <p class="mt-2 text-sm text-slate-600">
+                100 % čerstvé suroviny bez rafinovaného cukru. Bezlepkové a bezlaktózové varianty řešíme automaticky.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="rounded-full bg-violet-50 px-3 py-1 text-xs font-bold text-violet-800">Borůvkové duhové lívanečky</span>
+                <span class="rounded-full bg-amber-50 px-3 py-1 text-xs font-bold text-amber-800">Dýňový krém s krutony</span>
+                <span class="rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-800">Ovocné špízy</span>
+                <span class="rounded-full bg-sky-50 px-3 py-1 text-xs font-bold text-sky-800">Jednorožčí sušenky</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story, Safety Pillars & Testimonials (#pribeh) -->
+    <section id="pribeh" class="border-b border-indigo-950/10 bg-white py-20 px-4 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-6xl space-y-16">
+        <div class="grid items-center gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-5">
+            <div class="overflow-hidden rounded-[2rem] holo-border-light p-2 shadow-xl">
+              <img
+                src="./assets/images/olivie-atelier-founders.jpg"
+                width="1200"
+                height="896"
+                loading="lazy"
+                decoding="async"
+                alt="Světlý dřevěný ateliér školky OLIVÍKEND s oblouky, plyšovými jednorožci a miniaturním dřevěným Bellerwagenem."
+                class="aspect-[4/3] w-full rounded-[1.5rem] object-cover"
+              >
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-5">
+            <span class="inline-flex items-center gap-2 rounded-full border border-violet-500/20 bg-violet-500/5 px-3 py-1 text-xs font-bold tracking-wider text-violet-800 uppercase">
+              <i data-lucide="heart-handshake" class="h-3.5 w-3.5"></i>
+              <span>Příběh &amp; Garance bezpečnosti</span>
+            </span>
+            <h2 class="font-display text-3xl leading-tight font-extrabold text-[#161129] sm:text-5xl">
+              Založeno s <span class="font-serif italic font-normal holo-text-light-bg">Olívií</span> — fantazie i jistota pro rodiče
+            </h2>
+            <p class="text-base leading-relaxed text-slate-600">
+              Nápad na OLIVÍKEND vznikl během společných víkendových procházek s mou dcerou Olívií. Přáli jsme si místo, kde je dětská fantazie — létající jednorožci, společné vaření a jízda v německém Bellerwagenu — brána naprosto vážně, a přitom mají rodiče jistotu špičkové péče.
+            </p>
+
+            <div class="grid gap-3 sm:grid-cols-2 pt-2">
+              <div class="rounded-2xl border border-indigo-950/10 bg-[#FAF9FC] p-4">
+                <div class="flex items-center gap-2 font-display text-sm font-bold text-[#161129]">
+                  <i data-lucide="stethoscope" class="h-4 w-4 text-rose-600"></i>
+                  <span>První pomoc &amp; dohled</span>
+                </div>
+                <p class="mt-1 text-xs text-slate-600">Každý průvodce má certifikovaný kurz první pomoci u dětí a lékárničku v Bellerwagenu.</p>
+              </div>
+              <div class="rounded-2xl border border-indigo-950/10 bg-[#FAF9FC] p-4">
+                <div class="flex items-center gap-2 font-display text-sm font-bold text-[#161129]">
+                  <i data-lucide="map-pin" class="h-4 w-4 text-violet-700"></i>
+                  <span>Živá GPS poloha vozíku</span>
+                </div>
+                <p class="mt-1 text-xs text-slate-600">Po celou dobu výletu máte v rodičovském odkazu přehled, kde se expedice nachází.</p>
+              </div>
+              <div class="rounded-2xl border border-indigo-950/10 bg-[#FAF9FC] p-4">
+                <div class="flex items-center gap-2 font-display text-sm font-bold text-[#161129]">
+                  <i data-lucide="camera" class="h-4 w-4 text-sky-600"></i>
+                  <span>Fotoreport každé 2 hodiny</span>
+                </div>
+                <p class="mt-1 text-xs text-slate-600">Pravidelné krátké zprávy a fotky z vaření i z Bellerwagenu přímo na váš telefon.</p>
+              </div>
+              <div class="rounded-2xl border border-indigo-950/10 bg-[#FAF9FC] p-4">
+                <div class="flex items-center gap-2 font-display text-sm font-bold text-[#161129]">
+                  <i data-lucide="users" class="h-4 w-4 text-emerald-600"></i>
+                  <span>Malá skupina (max. 12 dětí)</span>
+                </div>
+                <p class="mt-1 text-xs text-slate-600">Jezdíme maximálně ve 3 Bellerwagenech se 4 průvodci — individuální péče pro každého.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid gap-5 md:grid-cols-3" aria-label="Ohlasy rodičů">
+          <figure class="flex flex-col justify-between gap-4 rounded-3xl border border-indigo-950/10 bg-[#FAF9FC] p-6">
+            <blockquote class="text-sm leading-relaxed text-slate-700">
+              „Poprvé za čtyři roky jsme si v sobotu v klidu vypili teplou kávu a zašli do sauny. Sofinka mezitím pekla lívance a v Bellerwagenu hledala jednorožce.“
+            </blockquote>
+            <figcaption class="text-xs font-bold text-violet-800">Klára M., maminka Sofinky (4 roky)</figcaption>
+          </figure>
+          <figure class="flex flex-col justify-between gap-4 rounded-3xl border border-indigo-950/10 bg-[#FAF9FC] p-6">
+            <blockquote class="text-sm leading-relaxed text-slate-700">
+              „Tobiáš se zpočátku bál cizího prostředí, ale když viděl dřevěný Bellerwagen s duhovou stříškou a 5bodovými pásy, nastoupil jako kapitán.“
+            </blockquote>
+            <figcaption class="text-xs font-bold text-violet-800">Marek D., tatínek Tobiáše (5 let)</figcaption>
+          </figure>
+          <figure class="flex flex-col justify-between gap-4 rounded-3xl border border-indigo-950/10 bg-[#FAF9FC] p-6">
+            <blockquote class="text-sm leading-relaxed text-slate-700">
+              „Fotky každé dvě hodiny jsou k nezaplacení. Vidíte nadšení dětí, poctivou stravu i to, jak se jim průvodci opravdu věnují.“
+            </blockquote>
+            <figcaption class="text-xs font-bold text-violet-800">Tereza K., maminka Emičky (3 roky)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing (#cenik) -->
+    <section id="cenik" class="border-b border-indigo-950/10 py-20 px-4 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-6xl">
+        <div class="mx-auto max-w-2xl text-center space-y-3">
+          <span class="inline-flex items-center gap-2 rounded-full border border-violet-500/20 bg-violet-500/5 px-3 py-1 text-xs font-bold tracking-wider text-violet-800 uppercase">
+            <i data-lucide="tag" class="h-3.5 w-3.5"></i>
+            <span>Transparentní ceník</span>
+          </span>
+          <h2 class="font-display text-3xl font-extrabold tracking-tight text-[#161129] sm:text-5xl">
+            Vyberte si svůj <span class="font-serif italic font-normal holo-text-light-bg">víkendový balíček</span>
+          </h2>
+          <p class="text-base text-slate-600">
+            V ceně je celodenní péče v malé skupině, výlety Bellerwagenem, společné vaření, teplý bio oběd, svačinky i tvořivý materiál.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 lg:grid-cols-3">
+          <article class="flex flex-col justify-between rounded-3xl border border-indigo-950/10 bg-white p-7 shadow-sm">
+            <div>
+              <h3 class="font-display text-xl font-bold text-[#161129]">Jednodenní dobrodružství</h3>
+              <p class="mt-1 text-xs font-medium text-slate-500">Sobota nebo neděle (8:30–18:00)</p>
+              <div class="mt-4 font-display text-4xl font-extrabold text-[#161129]">1 490 Kč</div>
+              <ul class="mt-6 space-y-2.5 text-sm text-slate-600">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600 shrink-0"></i>Dopolední i odpolední výlet v Bellerwagenu</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600 shrink-0"></i>Společné vaření + teplý bio oběd</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600 shrink-0"></i>Duhový pas objevitele &amp; fotoreport</li>
+              </ul>
+            </div>
+            <button type="button" class="mt-8 w-full rounded-full border border-indigo-950/15 bg-[#FAF9FC] py-3 text-sm font-bold text-[#161129] transition hover:border-violet-600 hover:text-violet-700 cursor-pointer" data-select-package="one-day">
+              Vybrat balíček
+            </button>
+          </article>
+
+          <article class="relative flex flex-col justify-between rounded-3xl holo-border-light p-7 shadow-xl">
+            <span class="absolute -top-3 right-6 rounded-full bg-gradient-to-r from-[#FF4D8D] to-[#7C3AED] px-3.5 py-1 text-xs font-bold text-white shadow">Nejoblíbenější</span>
+            <div>
+              <h3 class="font-display text-xl font-bold text-[#161129]">Celý Duhový Víkend</h3>
+              <p class="mt-1 text-xs font-medium text-slate-500">Sobota + neděle (oba dny 8:30–18:00)</p>
+              <div class="mt-4 font-display text-4xl font-extrabold text-violet-700">2 690 Kč</div>
+              <ul class="mt-6 space-y-2.5 text-sm text-slate-600">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600 shrink-0"></i>Oba dny plné Bellerwagen expedic</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600 shrink-0"></i>Vaření, pečení lívanečků i kompletní strava</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600 shrink-0"></i>Přednostní výběr designu vozíku</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600 shrink-0"></i>Výtvory z dílny Olívie na památku</li>
+              </ul>
+            </div>
+            <button type="button" class="mt-8 w-full rounded-full bg-gradient-to-r from-[#FF4D8D] via-[#D946EF] to-[#7C3AED] py-3 text-sm font-bold text-white shadow-lg shadow-fuchsia-500/20 transition hover:opacity-95 cursor-pointer" data-select-package="full-weekend">
+              Vybrat balíček
+            </button>
+          </article>
+
+          <article class="flex flex-col justify-between rounded-3xl border border-indigo-950/10 bg-white p-7 shadow-sm">
+            <div>
+              <h3 class="font-display text-xl font-bold text-[#161129]">Hvězdný Víkend s přespáním</h3>
+              <p class="mt-1 text-xs font-medium text-slate-500">So 9:00 → Ne 17:00 (pro děti 4–7 let)</p>
+              <div class="mt-4 font-display text-4xl font-extrabold text-[#161129]">3 890 Kč</div>
+              <ul class="mt-6 space-y-2.5 text-sm text-slate-600">
+                <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600 shrink-0"></i>Vše z Celého Duhového Víkendu</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600 shrink-0"></i>Večerní pyžamová čtení pod hvězdami</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600 shrink-0"></i>Teplá večeře &amp; nedělní lívanečky</li>
+                <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600 shrink-0"></i>Nepřetržitý dohled zkušené průvodkyně</li>
+              </ul>
+            </div>
+            <button type="button" class="mt-8 w-full rounded-full border border-indigo-950/15 bg-[#FAF9FC] py-3 text-sm font-bold text-[#161129] transition hover:border-violet-600 hover:text-violet-700 cursor-pointer" data-select-package="sleepover">
+              Vybrat balíček
+            </button>
+          </article>
+        </div>
+
+        <p class="mt-8 rounded-2xl border border-violet-500/20 bg-violet-500/5 px-5 py-4 text-center text-sm text-slate-700">
+          <strong>Sourozenecká sleva 15 %:</strong> Při přihlášení sourozence získáváte automaticky 15% slevu na druhé dítě. Páteční hodinová adaptace v ateliéru je zdarma.
+        </p>
+      </div>
+    </section>
+
+    <!-- Registration Form (#prihlaska) -->
+    <section id="prihlaska" class="border-b border-indigo-950/10 py-20 px-4 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-6xl">
+        <div class="max-w-2xl space-y-3">
+          <span class="inline-flex items-center gap-2 rounded-full border border-violet-500/20 bg-violet-500/5 px-3 py-1 text-xs font-bold tracking-wider text-violet-800 uppercase">
+            <i data-lucide="ticket" class="h-3.5 w-3.5"></i>
+            <span>Rezervace místa</span>
+          </span>
+          <h2 class="font-display text-3xl font-extrabold tracking-tight text-[#161129] sm:text-5xl">
+            Přihlaste dítě do <span class="font-serif italic font-normal holo-text-light-bg">Bellerwagenu</span>
+          </h2>
+          <p class="text-base text-slate-600">
+            Po odeslání vám okamžitě vystavíme interaktivní <strong>Duhový palubní lístek</strong> s potvrzením termínu, ceny a seznamem věcí do batůžku.
+          </p>
+        </div>
+
+        <div class="mt-10 grid items-start gap-8 lg:grid-cols-12">
+          <form id="booking-form" class="lg:col-span-8 rounded-[2rem] border border-indigo-950/10 bg-white p-6 shadow-xl shadow-indigo-950/5 sm:p-9" novalidate>
+            <div class="space-y-5">
+              <div class="field flex flex-col">
+                <label for="weekend-date" class="text-sm font-bold text-[#161129]">Termín víkendu</label>
+                <span id="weekend-date-hint" class="mb-1.5 text-xs text-slate-500">Vyberte preferovaný víkend podle volné kapacity.</span>
+                <select id="weekend-date" name="weekendDate" required aria-invalid="false" aria-describedby="weekend-date-hint" data-error="weekend-date-error" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#161129]">
+                  <option value="">-- Vyberte termín --</option>
+                  <option value="12.–13. prosince 2026 (Zbývají 3 místa)">12.–13. prosince 2026 (Zbývají 3 místa)</option>
+                  <option value="19.–20. prosince 2026 (Zbývá 5 míst)">19.–20. prosince 2026 (Zbývá 5 míst)</option>
+                  <option value="9.–10. ledna 2027 (Zbývá 8 míst)">9.–10. ledna 2027 (Zbývá 8 míst)</option>
+                  <option value="16.–17. ledna 2027 (Volno)">16.–17. ledna 2027 (Volno)</option>
+                </select>
+                <div id="weekend-date-error" class="error-msg">
+                  <span role="img" aria-label="Chyba">!</span> Vyberte prosím víkendový termín ze seznamu.
+                </div>
+              </div>
+
+              <fieldset class="border-0 p-0">
+                <legend class="text-sm font-bold text-[#161129]">Víkendový balíček</legend>
+                <span class="mb-2 block text-xs text-slate-500">Balíček můžete zvolit i kliknutím v ceníku výše.</span>
+                <div class="grid gap-3 sm:grid-cols-3">
+                  <label class="relative flex flex-col rounded-xl border border-slate-200 bg-[#FAF9FC] p-3.5 cursor-pointer has-[:checked]:border-violet-600 has-[:checked]:bg-white has-[:checked]:ring-2 has-[:checked]:ring-violet-600/20">
+                    <input type="radio" name="packageType" value="one-day" class="sr-only">
+                    <span class="text-xs font-bold text-[#161129]">Jednodenní</span>
+                    <span class="mt-0.5 font-display text-base font-extrabold text-violet-700">1 490 Kč</span>
+                  </label>
+                  <label class="relative flex flex-col rounded-xl border border-slate-200 bg-[#FAF9FC] p-3.5 cursor-pointer has-[:checked]:border-violet-600 has-[:checked]:bg-white has-[:checked]:ring-2 has-[:checked]:ring-violet-600/20">
+                    <input type="radio" name="packageType" value="full-weekend" class="sr-only" checked>
+                    <span class="text-xs font-bold text-[#161129]">Celý Duhový Víkend</span>
+                    <span class="mt-0.5 font-display text-base font-extrabold text-violet-700">2 690 Kč</span>
+                  </label>
+                  <label class="relative flex flex-col rounded-xl border border-slate-200 bg-[#FAF9FC] p-3.5 cursor-pointer has-[:checked]:border-violet-600 has-[:checked]:bg-white has-[:checked]:ring-2 has-[:checked]:ring-violet-600/20">
+                    <input type="radio" name="packageType" value="sleepover" class="sr-only">
+                    <span class="text-xs font-bold text-[#161129]">Hvězdný s přespáním</span>
+                    <span class="mt-0.5 font-display text-base font-extrabold text-violet-700">3 890 Kč</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div class="field flex flex-col">
+                  <label for="child-name" class="text-sm font-bold text-[#161129]">Jméno a příjmení dítěte</label>
+                  <span id="child-name-hint" class="mb-1.5 text-xs text-slate-500">Např. Sofinka Nováková</span>
+                  <input type="text" id="child-name" name="childName" required minlength="2" autocomplete="off" aria-invalid="false" aria-describedby="child-name-hint" data-error="child-name-error" placeholder="Jméno malého objevitele" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#161129]">
+                  <div id="child-name-error" class="error-msg">
+                    <span role="img" aria-label="Chyba">!</span> Zadejte prosím jméno dítěte (alespoň 2 znaky).
+                  </div>
+                </div>
+
+                <div class="field flex flex-col">
+                  <label for="child-age" class="text-sm font-bold text-[#161129]">Věk dítěte</label>
+                  <span id="child-age-hint" class="mb-1.5 text-xs text-slate-500">Školka je pro děti 2–7 let.</span>
+                  <select id="child-age" name="childAge" required aria-invalid="false" aria-describedby="child-age-hint" data-error="child-age-error" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#161129]">
+                    <option value="">-- Vyberte věk --</option>
+                    <option value="2 roky">2 roky</option>
+                    <option value="3 roky">3 roky</option>
+                    <option value="4 roky">4 roky</option>
+                    <option value="5 let">5 let</option>
+                    <option value="6 let">6 let</option>
+                    <option value="7 let">7 let</option>
+                  </select>
+                  <div id="child-age-error" class="error-msg">
+                    <span role="img" aria-label="Chyba">!</span> Vyberte prosím věk dítěte.
+                  </div>
+                </div>
+              </div>
+
+              <label class="flex items-start gap-3 rounded-xl border border-indigo-950/10 bg-[#FAF9FC] p-3.5 text-sm cursor-pointer">
+                <input type="checkbox" id="sibling-discount" name="siblingDiscount" class="mt-0.5 h-4 w-4 accent-violet-700 shrink-0">
+                <span><strong>Přidat sourozence (−15 % na druhé dítě)</strong> — pojedou společně v jednom Bellerwagenu.</span>
+              </label>
+
+              <div class="field flex flex-col">
+                <label for="wagon-choice" class="text-sm font-bold text-[#161129]">Vybraný Bellerwagen na výlety</label>
+                <span id="wagon-choice-hint" class="mb-1.5 text-xs text-slate-500">Propisuje se i z interaktivní dílny výše.</span>
+                <select id="wagon-choice" name="wagonChoice" aria-invalid="false" aria-describedby="wagon-choice-hint" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#161129]">
+                  <option value="Duhový Expres">Duhový Expres (klasická duhová stříška)</option>
+                  <option value="Létající Levandule">Létající Levandule (fialovo-růžový)</option>
+                  <option value="Kouzelná Máta">Kouzelná Máta (mátovo-nebeský)</option>
+                  <option value="Zlatý Jednorožec">Zlatý Jednorožec (sluneční &amp; třpytivý)</option>
+                </select>
+              </div>
+
+              <div class="grid gap-4 sm:grid-cols-2">
+                <div class="field flex flex-col">
+                  <label for="parent-name" class="text-sm font-bold text-[#161129]">Jméno rodiče / zástupce</label>
+                  <span id="parent-name-hint" class="mb-1.5 text-xs text-slate-500">Koho budeme vítat při předání.</span>
+                  <input type="text" id="parent-name" name="parentName" required minlength="2" autocomplete="name" aria-invalid="false" aria-describedby="parent-name-hint" data-error="parent-name-error" placeholder="Vaše celé jméno" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#161129]">
+                  <div id="parent-name-error" class="error-msg">
+                    <span role="img" aria-label="Chyba">!</span> Zadejte prosím jméno rodiče.
+                  </div>
+                </div>
+
+                <div class="field flex flex-col">
+                  <label for="parent-phone" class="text-sm font-bold text-[#161129]">Telefon rodiče</label>
+                  <span id="parent-phone-hint" class="mb-1.5 text-xs text-slate-500">Formát: např. +420 777 123 456 (pro fotky a GPS).</span>
+                  <input type="tel" id="parent-phone" name="parentPhone" required autocomplete="tel" pattern="(\+420\s?)?[0-9]{3}\s?[0-9]{3}\s?[0-9]{3}" aria-invalid="false" aria-describedby="parent-phone-hint" data-error="parent-phone-error" placeholder="+420 777 123 456" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#161129]">
+                  <div id="parent-phone-error" class="error-msg">
+                    <span role="img" aria-label="Chyba">!</span> Zadejte platné telefonní číslo (např. +420 777 123 456 nebo 777 123 456).
+                  </div>
+                </div>
+              </div>
+
+              <div class="field flex flex-col">
+                <label for="parent-email" class="text-sm font-bold text-[#161129]">E-mail rodiče</label>
+                <span id="parent-email-hint" class="mb-1.5 text-xs text-slate-500">Formát: jmeno@domena.cz — sem pošleme potvrzení.</span>
+                <input type="email" id="parent-email" name="parentEmail" required autocomplete="email" aria-invalid="false" aria-describedby="parent-email-hint" data-error="parent-email-error" placeholder="rodic@example.cz" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#161129]">
+                <div id="parent-email-error" class="error-msg">
+                  <span role="img" aria-label="Chyba">!</span> Zadejte prosím platný e-mail ve tvaru jmeno@domena.cz.
+                </div>
+              </div>
+
+              <div class="field flex flex-col">
+                <label for="notes" class="text-sm font-bold text-[#161129]">Poznámka (alergie, oblíbená barva jednorožce)</label>
+                <span id="notes-hint" class="mb-1.5 text-xs text-slate-500">Nepovinné — napište nám cokoliv, co dítěti udělá radost.</span>
+                <textarea id="notes" name="notes" rows="3" aria-describedby="notes-hint" placeholder="Např. bez laktózy, miluje fialové jednorožce..." class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-[#161129]"></textarea>
+              </div>
+
+              <div class="checkbox-field">
+                <label class="checkbox-row flex items-start gap-3 rounded-xl border border-indigo-950/10 bg-[#FAF9FC] p-3.5 text-sm cursor-pointer">
+                  <input type="checkbox" id="consent" name="consent" required aria-invalid="false" data-error="consent-error" class="mt-0.5 h-4 w-4 accent-violet-700 shrink-0">
+                  <span>Souhlasím s řádem víkendové školky OLIVÍKEND a se zpracováním údajů pro účely této nezávazné rezervace.</span>
+                </label>
+                <div id="consent-error" class="error-msg">
+                  <span role="img" aria-label="Chyba">!</span> Pro vystavení palubního lístku potvrďte prosím souhlas.
+                </div>
+              </div>
+
+              <button type="submit" class="w-full rounded-full bg-gradient-to-r from-[#FF4D8D] via-[#D946EF] to-[#7C3AED] py-4 text-base font-bold text-white shadow-xl shadow-fuchsia-500/25 transition hover:opacity-95 cursor-pointer">
+                Vystavit Duhový palubní lístek
+              </button>
+            </div>
+          </form>
+
+          <aside class="lg:col-span-4 lg:sticky lg:top-24 rounded-[2rem] bg-[#090711] p-7 text-white shadow-2xl" aria-label="Shrnutí rezervace">
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-bold text-amber-300">Přehled rezervace</span>
+            <h3 class="mt-3 font-display text-2xl font-bold">Váš víkendový balíček</h3>
+            <p class="mt-1 text-xs text-purple-200/75">Kalkulace se aktualizuje automaticky podle zvoleného programu a slevy.</p>
+
+            <ul class="mt-5 divide-y divide-white/10 text-sm">
+              <li class="flex justify-between gap-3 py-2.5"><span class="text-purple-200/70">Termín:</span><strong id="sum-date" class="text-right">Nevybrán</strong></li>
+              <li class="flex justify-between gap-3 py-2.5"><span class="text-purple-200/70">Balíček:</span><strong id="sum-package" class="text-right">Celý Duhový Víkend</strong></li>
+              <li class="flex justify-between gap-3 py-2.5"><span class="text-purple-200/70">Bellerwagen:</span><strong id="sum-wagon" class="text-right">Duhový Expres</strong></li>
+              <li class="flex justify-between gap-3 py-2.5"><span class="text-purple-200/70">1. dítě:</span><strong id="sum-base-price">2 690 Kč</strong></li>
+              <li id="sum-sibling-row" class="flex justify-between gap-3 py-2.5" hidden><span class="text-purple-200/70">2. dítě (−15 %):</span><strong id="sum-sibling-price">2 287 Kč</strong></li>
+            </ul>
+
+            <div class="mt-4 flex flex-wrap items-baseline justify-between gap-3 border-t border-white/20 pt-4">
+              <span class="text-sm text-purple-100">Celkem za víkend:</span>
+              <strong id="sum-total-price" class="font-display text-3xl font-extrabold text-amber-300 whitespace-nowrap">2 690 Kč</strong>
+            </div>
+
+            <p class="mt-4 text-xs text-purple-200/65">
+              Bezplatné zrušení nebo přesun termínu nejpozději 48 hodin před začátkem víkendu.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ (<details>) -->
+    <section id="faq" class="py-20 px-4 sm:px-8 sm:py-24">
+      <div class="mx-auto max-w-3xl">
+        <div class="text-center space-y-2 mb-10">
+          <span class="inline-flex items-center gap-2 rounded-full border border-violet-500/20 bg-violet-500/5 px-3 py-1 text-xs font-bold tracking-wider text-violet-800 uppercase">Časté otázky rodičů</span>
+          <h2 class="font-display text-3xl font-extrabold text-[#161129] sm:text-4xl">Na co se rodiče nejčastěji ptají</h2>
+        </div>
+
+        <div class="space-y-3">
+          <details class="group rounded-2xl border border-indigo-950/10 bg-white px-5 py-4" open>
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-base font-bold text-[#161129]">
+              <span>Co když během výletu v Bellerwagenu zaprší?</span>
+              <i data-lucide="chevron-down" class="h-4 w-4 text-violet-700 transition group-open:rotate-180 shrink-0"></i>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              Všechny Bellerwageny mají nepromokavou duhovou stříšku a v boční kapse vozíme průhlednou panoramatickou pláštěnku. Při silnějším dešti program přesouváme do vyhřátého ateliéru s vařením a tvořením.
+            </p>
+          </details>
+          <details class="group rounded-2xl border border-indigo-950/10 bg-white px-5 py-4">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-base font-bold text-[#161129]">
+              <span>Jak jsou děti v čtyřkolovém Bellerwagenu zajištěné?</span>
+              <i data-lucide="chevron-down" class="h-4 w-4 text-violet-700 transition group-open:rotate-180 shrink-0"></i>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              Každé ze čtyř polstrovaných sedadel má nastavitelný pětibodový bezpečnostní pás. Průvodce má na tažné oji mechanickou ruční brzdu a parkovací aretaci kol.
+            </p>
+          </details>
+          <details class="group rounded-2xl border border-indigo-950/10 bg-white px-5 py-4">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-base font-bold text-[#161129]">
+              <span>Moje dítě je stydlivé — zvládne víkend bez rodičů?</span>
+              <i data-lucide="chevron-down" class="h-4 w-4 text-violet-700 transition group-open:rotate-180 shrink-0"></i>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              Každé nové rodině nabízíme v pátek odpoledne hodinovou adaptaci v ateliéru zdarma, kde si dítě v klidu pohraje s miniaturním Bellerwagenem a seznámí se s Olívií i průvodci.
+            </p>
+          </details>
+          <details class="group rounded-2xl border border-indigo-950/10 bg-white px-5 py-4">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-base font-bold text-[#161129]">
+              <span>Co je potřeba dítěti sbalit s sebou do batůžku?</span>
+              <i data-lucide="chevron-down" class="h-4 w-4 text-violet-700 transition group-open:rotate-180 shrink-0"></i>
+            </summary>
+            <p class="mt-3 text-sm leading-relaxed text-slate-600">
+              Stačí bačkůrky do ateliéru, náhradní oblečení podle počasí, podepsaná lahvička na pití a oblíbený plyšák na odpolední pohádku. Vše ostatní je v ceně.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#090711] px-4 py-14 text-purple-100 sm:px-8">
+    <div class="mx-auto max-w-6xl">
+      <div class="grid gap-8 sm:grid-cols-3">
+        <div>
+          <h3 class="font-display text-xl font-extrabold text-white">OLIVÍKEND</h3>
+          <p class="mt-2 max-w-xs text-sm text-purple-200/75">
+            Víkendová školka s výlety v německém Bellerwagenu, společným vařením a létajícími jednorožci. Společný rodinný projekt s Olívií.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold tracking-wider text-amber-300 uppercase">Navigace</h4>
+          <ul class="mt-3 space-y-2 text-sm text-purple-200/75">
+            <li><a href="./index.html" class="hover:text-amber-300">Úvodní zážitek</a></li>
+            <li><a href="#bellerwagen" class="hover:text-amber-300">Výlety v Bellerwagenu</a></li>
+            <li><a href="#program" class="hover:text-amber-300">Program &amp; vaření</a></li>
+            <li><a href="#cenik" class="hover:text-amber-300">Ceník a balíčky</a></li>
+            <li><a href="#prihlaska" class="hover:text-amber-300">Přihláška dítěte</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-xs font-bold tracking-wider text-amber-300 uppercase">Kontakt &amp; Adresa</h4>
+          <ul class="mt-3 space-y-2 text-sm text-purple-200/75">
+            <li>Duhová 7, Praha 6 – Bubeneč</li>
+            <li><a href="mailto:ahoj@olivikend.cz" class="hover:text-amber-300">ahoj@olivikend.cz</a></li>
+            <li>Sobota &amp; Neděle: 8:30–18:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-purple-200/60">
+        <span>© 2026 OLIVÍKEND — Společný projekt s Olívií.</span>
+        <span>Interaktivní designový mockup projektu víkendové školky • Žádná data se neodesílají na server.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native <dialog>: Lightbox for Mockups -->
+  <dialog id="mockup-dialog" class="app-dialog" closedby="any" aria-labelledby="mockup-dialog-title">
+    <div class="flex items-center justify-between gap-4 border-b border-indigo-950/10 bg-white px-6 py-4">
+      <h1 id="mockup-dialog-title" class="font-display text-xl font-bold text-[#161129]">Designový mockup Bellerwagenu</h1>
+      <button type="button" class="grid h-9 w-9 place-items-center rounded-full border border-slate-200 bg-white text-lg font-bold text-[#161129] cursor-pointer" command="close" commandfor="mockup-dialog" data-close-dialog="mockup-dialog" aria-label="Zavřít náhled">×</button>
+    </div>
+    <div class="p-6">
+      <img id="mockup-dialog-img" class="mockup-dialog-img" src="./assets/images/expedition-forest-unicorns.jpg" alt="">
+      <p id="mockup-dialog-desc" class="text-sm leading-relaxed text-slate-600"></p>
+      <div id="mockup-dialog-tags" class="mt-3 flex flex-wrap gap-2"></div>
+      <div class="mt-5 flex flex-wrap justify-end gap-3">
+        <button type="button" class="rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-bold text-[#161129] cursor-pointer" command="close" commandfor="mockup-dialog" data-close-dialog="mockup-dialog">Zavřít</button>
+        <a href="#prihlaska" id="mockup-dialog-cta" class="rounded-full bg-gradient-to-r from-[#FF4D8D] to-[#7C3AED] px-5 py-2.5 text-sm font-bold text-white">Rezervovat tento výlet</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native <dialog>: Holographic Boarding Ticket -->
+  <dialog id="ticket-dialog" class="app-dialog" closedby="any" aria-labelledby="ticket-dialog-title">
+    <div class="flex items-center justify-between gap-4 border-b border-indigo-950/10 bg-white px-6 py-4">
+      <h1 id="ticket-dialog-title" class="font-display text-xl font-bold text-[#161129]">Duhový palubní lístek do Bellerwagenu</h1>
+      <button type="button" class="grid h-9 w-9 place-items-center rounded-full border border-slate-200 bg-white text-lg font-bold text-[#161129] cursor-pointer" command="close" commandfor="ticket-dialog" data-close-dialog="ticket-dialog" aria-label="Zavřít palubní lístek">×</button>
+    </div>
+    <div class="p-6">
+      <div class="rounded-2xl holo-border-light p-5">
+        <span id="ticket-code" class="inline-block rounded-full bg-[#090711] px-3 py-1 text-xs font-bold tracking-wider text-amber-300">OLV-2026-101</span>
+        <h2 class="mt-2 font-display text-xl font-bold text-[#161129]">Místo v Bellerwagenu je rezervováno!</h2>
+        <p class="mt-1 text-xs text-slate-600">Zakladatelka Olívie a tým průvodců se na vás už těší u duhové brány.</p>
+
+        <div class="mt-4 grid gap-3 sm:grid-cols-2">
+          <div><span class="block text-xs text-slate-500">Malý objevitel</span><strong id="ticket-child" class="text-sm text-[#161129]">—</strong></div>
+          <div><span class="block text-xs text-slate-500">Termín víkendu</span><strong id="ticket-date" class="text-sm text-[#161129]">—</strong></div>
+          <div><span class="block text-xs text-slate-500">Vybraný balíček</span><strong id="ticket-package" class="text-sm text-[#161129]">—</strong></div>
+          <div><span class="block text-xs text-slate-500">Vozík Bellerwagen</span><strong id="ticket-wagon" class="text-sm text-[#161129]">—</strong></div>
+          <div><span class="block text-xs text-slate-500">Rodič &amp; kontakt</span><strong id="ticket-parent" class="text-sm text-[#161129]">—</strong></div>
+          <div><span class="block text-xs text-slate-500">Celková cena</span><strong id="ticket-price" class="text-sm text-violet-700">—</strong></div>
+        </div>
+      </div>
+
+      <h3 class="mt-5 text-sm font-bold text-[#161129]">Co sbalit do batůžku:</h3>
+      <ul class="mt-2 space-y-1 text-xs text-slate-600">
+        <li>• Bačkůrky do ateliéru a náhradní oblečení podle počasí</li>
+        <li>• Podepsaná lahvička na pití (doplňujeme vodu i bylinkový čaj)</li>
+        <li>• Oblíbený plyšák pro poobědovou pohádku pod světelnou oblohou</li>
+      </ul>
+
+      <div class="mt-5 flex flex-wrap justify-end gap-3">
+        <button type="button" id="print-ticket-btn" class="rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-bold text-[#161129] cursor-pointer">Vytisknout lístek</button>
+        <button type="button" class="rounded-full bg-gradient-to-r from-[#FF4D8D] to-[#7C3AED] px-5 py-2.5 text-sm font-bold text-white cursor-pointer" command="close" commandfor="ticket-dialog" data-close-dialog="ticket-dialog">Hotovo</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Native <dialog>: Mobile Navigation -->
+  <dialog id="mobile-nav" class="mobile-nav-dialog" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="flex items-center justify-between gap-4">
+      <h1 id="mobile-nav-title" class="font-display text-lg font-bold text-white">Menu OLIVÍKEND</h1>
+      <button type="button" class="grid h-9 w-9 place-items-center rounded-full border border-white/20 bg-white/10 text-lg font-bold text-white cursor-pointer" command="close" commandfor="mobile-nav" data-close-dialog="mobile-nav" aria-label="Zavřít menu">×</button>
+    </div>
+    <ul class="mt-4 space-y-2 text-sm font-semibold">
+      <li><a href="./index.html" class="block rounded-xl bg-white/10 px-4 py-2.5 text-amber-300" data-mobile-nav-link>← Zpět na WOW zážitek</a></li>
+      <li><a href="#bellerwagen" class="block rounded-xl bg-white/5 px-4 py-2.5 text-white" data-mobile-nav-link>Výlety v Bellerwagenu</a></li>
+      <li><a href="#program" class="block rounded-xl bg-white/5 px-4 py-2.5 text-white" data-mobile-nav-link>Program &amp; vaření</a></li>
+      <li><a href="#pribeh" class="block rounded-xl bg-white/5 px-4 py-2.5 text-white" data-mobile-nav-link>Příběh &amp; Bezpečnost</a></li>
+      <li><a href="#cenik" class="block rounded-xl bg-white/5 px-4 py-2.5 text-white" data-mobile-nav-link>Ceník</a></li>
+      <li><a href="#prihlaska" class="block rounded-xl bg-gradient-to-r from-[#FF4D8D] to-[#7C3AED] px-4 py-2.5 text-white" data-mobile-nav-link>Přihlásit dítě</a></li>
+    </ul>
+  </dialog>
+</body>
+</html>

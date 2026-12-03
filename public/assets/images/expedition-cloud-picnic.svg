@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="picnic-title">
+  <title id="picnic-title">Výletní designový mockup Duhový piknik pod oblaky s Bellerwagenem a létajícím jednorožcem</title>
+  <defs>
+    <linearGradient id="sky-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="52%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="meadow-far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="meadow-near" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="picnic-rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF4D8D"/>
+      <stop offset="20%" stop-color="#FF9F1C"/>
+      <stop offset="40%" stop-color="#FFD166"/>
+      <stop offset="60%" stop-color="#06D6A0"/>
+      <stop offset="80%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="wood-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6D5A8"/>
+      <stop offset="100%" stop-color="#CA8E4E"/>
+    </linearGradient>
+    <radialGradient id="bubble-grad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#F0ABFC" stop-opacity="0.28"/>
+      <stop offset="80%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#FFD166" stop-opacity="0.5"/>
+    </radialGradient>
+    <radialGradient id="sun-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#FDE047" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FEF3C7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1200" height="900" fill="url(#sky-grad)"/>
+  <circle cx="980" cy="145" r="190" fill="url(#sun-glow)"/>
+
+  <!-- Giant Sky Rainbow Arc -->
+  <g fill="none" stroke-linecap="round" opacity="0.72">
+    <path d="M -40 460 A 560 440 0 0 1 1080 390" stroke="#FF4D8D" stroke-width="22"/>
+    <path d="M -20 472 A 540 422 0 0 1 1060 404" stroke="#FF9F1C" stroke-width="22"/>
+    <path d="M 0 484 A 520 404 0 0 1 1040 418" stroke="#FFD166" stroke-width="22"/>
+    <path d="M 20 496 A 500 386 0 0 1 1020 432" stroke="#06D6A0" stroke-width="22"/>
+    <path d="M 40 508 A 480 368 0 0 1 1000 446" stroke="#38BDF8" stroke-width="22"/>
+    <path d="M 60 520 A 460 350 0 0 1 980 460" stroke="#A855F7" stroke-width="22"/>
+  </g>
+
+  <!-- Fluffy Clouds -->
+  <g fill="#FFFFFF" opacity="0.94">
+    <path d="M 100 220 Q 110 170 165 170 Q 195 130 250 148 Q 305 135 330 182 Q 375 186 378 228 Q 375 256 335 258 L 130 258 Q 92 254 100 220 Z"/>
+    <path d="M 790 255 Q 802 208 852 212 Q 884 170 936 188 Q 988 180 1008 222 Q 1046 226 1046 262 Q 1042 290 1002 292 L 820 292 Q 782 288 790 255 Z"/>
+  </g>
+
+  <!-- Flying Winged Unicorn in Sky -->
+  <g transform="translate(565, 138)">
+    <!-- Shimmering Sparkle Trail -->
+    <g fill="#FEF08A">
+      <circle cx="-46" cy="116" r="5" opacity="0.7"/>
+      <circle cx="-82" cy="134" r="4" opacity="0.55"/>
+      <circle cx="-18" cy="130" r="6" opacity="0.85"/>
+      <path d="M -55 86 L -50 96 L -40 101 L -50 106 L -55 116 L -60 106 L -70 101 L -60 96 Z"/>
+    </g>
+    <!-- Unicorn Body -->
+    <path d="M 44 108 C 52 72, 92 60, 134 64 C 156 66, 174 44, 184 26 C 194 30, 200 40, 212 44 L 220 53 C 208 62, 194 64, 185 68 C 182 94, 168 112, 146 118 L 160 148 L 146 152 L 130 120 C 110 122, 90 120, 74 116 L 62 150 L 48 146 L 56 114 C 34 116, 16 128, 4 146 C 10 120, 26 108, 44 108 Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2.5"/>
+    <!-- Rainbow Mane & Tail -->
+    <path d="M 180 28 C 160 32, 142 46, 128 62" stroke="#FF4D8D" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <path d="M 172 38 C 156 44, 142 54, 132 66" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M 42 108 C 18 106, 4 118, -4 134" stroke="url(#picnic-rainbow)" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <!-- Golden Horn -->
+    <polygon points="189,26 218,0 198,34" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.5"/>
+    <!-- Iridescent Rainbow Wings -->
+    <path d="M 118 70 C 90 18, 34 10, 12 32 C 36 44, 68 58, 96 80 Z" fill="url(#picnic-rainbow)" fill-opacity="0.72" stroke="#FFFFFF" stroke-width="2"/>
+    <path d="M 110 74 C 84 36, 42 36, 22 52 C 44 58, 72 68, 94 82 Z" fill="#FFFDF9" fill-opacity="0.62"/>
+  </g>
+
+  <!-- Rolling Hills -->
+  <path d="M 0 530 Q 280 440 620 510 T 1200 475 L 1200 900 L 0 900 Z" fill="url(#meadow-far)"/>
+  <path d="M 0 595 Q 340 520 740 585 T 1200 550 L 1200 900 L 0 900 Z" fill="url(#meadow-near)"/>
+
+  <!-- Wildflowers on Meadow -->
+  <g>
+    <circle cx="95" cy="790" r="8" fill="#FEF08A"/><circle cx="155" cy="825" r="7" fill="#F472B6"/>
+    <circle cx="235" cy="852" r="9" fill="#FFFFFF"/><circle cx="1040" cy="785" r="8" fill="#FEF08A"/>
+    <circle cx="1115" cy="820" r="8" fill="#F472B6"/><circle cx="965" cy="840" r="7" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Parked German Bellerwagen (Left-Center) -->
+  <g transform="translate(105, 440)">
+    <ellipse cx="220" cy="245" rx="205" ry="22" fill="#064E3B" fill-opacity="0.28"/>
+    <!-- Canopy -->
+    <line x1="65" y1="36" x2="65" y2="128" stroke="#FFFDF9" stroke-width="6"/>
+    <line x1="355" y1="36" x2="355" y2="128" stroke="#FFFDF9" stroke-width="6"/>
+    <path d="M 46 38 Q 210 -24 374 38 L 364 62 Q 210 10 56 62 Z" fill="url(#picnic-rainbow)" stroke="#FFFDF9" stroke-width="3"/>
+    <!-- Fluttering Ribbons -->
+    <path d="M 56 62 Q 36 98 22 126" stroke="#FF4D8D" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M 62 64 Q 44 102 38 134" stroke="#FFD166" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M 364 62 Q 382 96 392 124" stroke="#38BDF8" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- Wagon Wooden Box -->
+    <polygon points="48,118 372,118 352,196 68,196" fill="url(#wood-body)" stroke="#92400E" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="58" y1="156" x2="362" y2="156" stroke="#92400E" stroke-width="2" stroke-opacity="0.5"/>
+    <!-- Tow Handle resting on grass -->
+    <line x1="356" y1="192" x2="458" y2="232" stroke="#92400E" stroke-width="8" stroke-linecap="round"/>
+    <!-- Wheels -->
+    <circle cx="116" cy="212" r="36" fill="#1E293B" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="116" cy="212" r="20" fill="#FF4D8D"/>
+    <circle cx="304" cy="212" r="36" fill="#1E293B" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="304" cy="212" r="20" fill="#38BDF8"/>
+  </g>
+
+  <!-- Large Pastel Picnic Blanket & Fresh Fruit Bowls -->
+  <g transform="translate(550, 625)">
+    <polygon points="85,0 530,18 590,192 10,174" fill="#FFFDF9" stroke="#F472B6" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Blanket Rainbow Stripes -->
+    <polygon points="95,18 518,34 528,62 84,46" fill="#FDE68A" opacity="0.65"/>
+    <polygon points="64,74 544,90 554,118 54,102" fill="#BAE6FD" opacity="0.65"/>
+    <polygon points="34,128 568,144 578,172 24,156" fill="#FBCFE8" opacity="0.65"/>
+
+    <!-- Picnic Basket -->
+    <rect x="395" y="18" width="96" height="62" rx="12" fill="#D97706" stroke="#92400E" stroke-width="3"/>
+    <path d="M 412 18 Q 443 -22 474 18" fill="none" stroke="#92400E" stroke-width="5"/>
+
+    <!-- Wooden Bowls with Strawberries & Blueberries -->
+    <ellipse cx="215" cy="94" rx="46" ry="18" fill="#B45309"/>
+    <circle cx="202" cy="84" r="9" fill="#EF4444"/><circle cx="220" cy="82" r="9" fill="#EF4444"/>
+    <circle cx="234" cy="86" r="8" fill="#4F46E5"/><circle cx="212" cy="92" r="7" fill="#4F46E5"/>
+
+    <ellipse cx="322" cy="116" rx="40" ry="16" fill="#B45309"/>
+    <circle cx="312" cy="108" r="8" fill="#F59E0B"/><circle cx="328" cy="106" r="8" fill="#10B981"/>
+
+    <!-- Happy Kids Silhouettes Sitting on Blanket -->
+    <!-- Child 1 -->
+    <circle cx="145" cy="30" r="24" fill="#FDBA74"/>
+    <path d="M 122 24 Q 145 -2 168 24" fill="#78350F"/>
+    <rect x="122" y="54" width="46" height="44" rx="16" fill="#FF4D8D"/>
+    <!-- Child 2 (holding bubble wand) -->
+    <circle cx="275" cy="18" r="24" fill="#FED7AA"/>
+    <path d="M 250 14 Q 275 -10 300 14" fill="#D97706"/>
+    <rect x="252" y="42" width="46" height="48" rx="16" fill="#38BDF8"/>
+    <line x1="296" y1="54" x2="342" y2="24" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="348" cy="18" r="10" fill="none" stroke="#FF4D8D" stroke-width="3"/>
+  </g>
+
+  <!-- Giant Iridescent Rainbow Soap Bubbles Floating Up -->
+  <g>
+    <circle cx="885" cy="540" r="46" fill="url(#bubble-grad)" stroke="#FFFFFF" stroke-width="2.5"/>
+    <ellipse cx="868" cy="522" rx="12" ry="7" transform="rotate(-30 868 522)" fill="#FFFFFF" opacity="0.8"/>
+
+    <circle cx="968" cy="442" r="58" fill="url(#bubble-grad)" stroke="#FFFFFF" stroke-width="2.5"/>
+    <ellipse cx="946" cy="418" rx="16" ry="9" transform="rotate(-30 946 418)" fill="#FFFFFF" opacity="0.85"/>
+
+    <circle cx="825" cy="396" r="32" fill="url(#bubble-grad)" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="1045" cy="336" r="38" fill="url(#bubble-grad)" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="755" cy="310" r="22" fill="url(#bubble-grad)" stroke="#FFFFFF" stroke-width="1.8"/>
+  </g>
+</svg>

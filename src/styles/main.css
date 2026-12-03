@@ -1,0 +1,391 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid #A855F7;
+    outline-offset: 3px;
+  }
+}
+
+/* Holographic rainbow text & subtle editorial accents */
+.holo-text {
+  background: linear-gradient(
+    115deg,
+    #FF6B9D 0%,
+    #FFBE55 24%,
+    #4ADE80 48%,
+    #38BDF8 74%,
+    #C084FC 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.holo-text-light-bg {
+  background: linear-gradient(
+    115deg,
+    #C81E61 0%,
+    #D97706 26%,
+    #059669 52%,
+    #0284C7 76%,
+    #6D28D9 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.holo-border {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(#120D24, #120D24) padding-box,
+    linear-gradient(125deg, rgba(255, 77, 141, 0.7), rgba(255, 209, 102, 0.65), rgba(56, 189, 248, 0.7), rgba(168, 85, 247, 0.75)) border-box;
+}
+
+.holo-border-light {
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(#FFFFFF, #FFFFFF) padding-box,
+    linear-gradient(125deg, #FF4D8D, #FF9F1C, #06D6A0, #38BDF8, #7C3AED) border-box;
+}
+
+.glass-dark {
+  background: rgba(15, 11, 30, 0.68);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(30, 22, 56, 0.1);
+}
+
+/* Visually hidden live region */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: 1rem;
+  z-index: 200;
+  padding: 0.7rem 1.25rem;
+  border-radius: 9999px;
+  background: #090711;
+  color: #FFFDF9;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* ==========================================================================
+   Scroll-driven Story Chapters & Marquee
+   ========================================================================== */
+@keyframes marquee-scroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes scroll-cue-bob {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, 7px, 0);
+  }
+}
+
+@keyframes wagon-bounce {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate3d(0, -3px, 0) rotate(-0.8deg);
+  }
+  75% {
+    transform: translate3d(0, -2px, 0) rotate(0.8deg);
+  }
+}
+
+@keyframes wheel-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes unicorn-glide {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-2deg);
+  }
+  50% {
+    transform: translate3d(16px, -10px, 0) rotate(3deg);
+  }
+}
+
+@keyframes sparkle-drift {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translate3d(0, 0, 0) scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: translate3d(-8px, -6px, 0) scale(1.1);
+  }
+}
+
+@keyframes bubble-rise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.7);
+  }
+  30% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(-12px, -36px, 0) scale(1.15);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-motion="paused"]) .marquee-track {
+    animation: marquee-scroll 28s linear infinite;
+  }
+
+  html:not([data-motion="paused"]) .scroll-cue-icon {
+    animation: scroll-cue-bob 2.2s ease-in-out infinite;
+  }
+
+  html:not([data-motion="paused"]) .bellerwagen-stage.is-riding #wagon-body-group {
+    animation: wagon-bounce 0.7s ease-in-out infinite;
+  }
+
+  html:not([data-motion="paused"]) .bellerwagen-stage.is-riding .svg-wheel-spin {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: wheel-spin 0.85s linear infinite;
+  }
+
+  html:not([data-motion="paused"]) .bellerwagen-stage.is-riding #layer-unicorn {
+    animation: unicorn-glide 1.8s ease-in-out infinite;
+  }
+
+  html:not([data-motion="paused"]) .bellerwagen-stage.is-riding #layer-sparkles {
+    animation: sparkle-drift 0.9s ease-in-out infinite;
+  }
+
+  html:not([data-motion="paused"]) .bellerwagen-stage.is-riding .svg-bubble {
+    animation: bubble-rise 1.6s ease-out infinite;
+  }
+}
+
+/* Reduced / Paused motion fallback for pinned scrollytelling */
+@media (prefers-reduced-motion: reduce) {
+  .story-pin-viewport {
+    height: auto !important;
+    min-height: 0 !important;
+    padding-block: 3rem !important;
+  }
+  .story-chapters-stack {
+    position: relative !important;
+    height: auto !important;
+    display: grid !important;
+    gap: 3rem !important;
+  }
+  .story-chapter {
+    position: relative !important;
+    inset: auto !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}
+
+html[data-motion="paused"] .story-pin-viewport {
+  height: auto !important;
+  min-height: 0 !important;
+  padding-block: 3rem !important;
+}
+
+html[data-motion="paused"] .story-chapters-stack {
+  position: relative !important;
+  height: auto !important;
+  display: grid !important;
+  gap: 3rem !important;
+}
+
+html[data-motion="paused"] .story-chapter {
+  position: relative !important;
+  inset: auto !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+  clip-path: none !important;
+}
+
+/* ==========================================================================
+   Native <dialog> Modals (Strict Modern Web Guidance)
+   ========================================================================== */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(9, 7, 17, 0.76);
+  backdrop-filter: blur(10px);
+}
+
+.app-dialog {
+  width: min(100% - 2rem, 760px);
+  max-height: 90dvh;
+  margin: auto;
+  padding: 0;
+  border-radius: 1.5rem;
+  background: #FAF9FC;
+  color: #161129;
+  border: 1px solid rgba(124, 58, 237, 0.24);
+  box-shadow: 0 28px 80px rgba(9, 7, 17, 0.45);
+  overflow: auto;
+}
+
+.app-dialog[open] {
+  display: block;
+}
+
+.mockup-dialog-img {
+  width: 100%;
+  max-height: 48dvh;
+  object-fit: contain;
+  background: #090711;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.mobile-nav-dialog {
+  width: min(100% - 2rem, 360px);
+  border-radius: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: #0E0B1A;
+  color: #FFFDF9;
+  padding: 1.5rem;
+  margin: auto;
+}
+
+.mobile-nav-dialog[open] {
+  display: block;
+}
+
+/* ==========================================================================
+   Form Validation After Interaction (:user-invalid / :user-valid + fallback)
+   ========================================================================== */
+.field :is(input, select, textarea):is(:user-invalid, .user-invalid-fallback) {
+  border-color: #DC2626 !important;
+  background-color: #FEF2F2 !important;
+}
+
+.field :is(input, select, textarea):is(:user-invalid, .user-invalid-fallback) + .error-msg {
+  display: flex;
+}
+
+.field :is(input, select, textarea):is(:user-valid, .user-valid-fallback) {
+  border-color: #059669 !important;
+}
+
+.checkbox-field .checkbox-row:has(input:is(:user-invalid, .user-invalid-fallback)) {
+  border-color: #DC2626 !important;
+  background-color: #FEF2F2 !important;
+}
+
+.checkbox-field:has(input:is(:user-invalid, .user-invalid-fallback)) .error-msg {
+  display: flex;
+}
+
+.error-msg {
+  display: none;
+  align-items: center;
+  gap: 0.35rem;
+  color: #B91C1C;
+  font-size: 0.78rem;
+  font-weight: 600;
+  margin-top: 0.38rem;
+}
+
+/* Hotspot buttons */
+.hotspot-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.hotspot-pin:hover,
+.hotspot-pin[aria-pressed="true"] {
+  transform: translate(-50%, -50%) scale(1.16);
+}
+
+/* Print ticket */
+@media print {
+  body > *:not(#ticket-dialog) {
+    display: none !important;
+  }
+  #ticket-dialog {
+    position: static;
+    border: 1px solid #000;
+    box-shadow: none;
+    max-height: none;
+  }
+}

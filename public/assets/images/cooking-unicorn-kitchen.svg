@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="cook-title">
+  <title id="cook-title">Společné vaření borůvkových duhových lívanečků v kuchyňce Olívie</title>
+  <defs>
+    <linearGradient id="cook-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF7ED"/>
+      <stop offset="50%" stop-color="#FDF2F8"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="cook-rainbow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF4D8D"/>
+      <stop offset="25%" stop-color="#FF9F1C"/>
+      <stop offset="50%" stop-color="#FFD166"/>
+      <stop offset="75%" stop-color="#06D6A0"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="birch-counter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7DFC0"/>
+      <stop offset="55%" stop-color="#E7C192"/>
+      <stop offset="100%" stop-color="#C89B63"/>
+    </linearGradient>
+    <radialGradient id="warm-window" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFF7ED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pancake-golden" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="bowl-ceramics" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E9D5FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Warm Sunlit Nordic Kitchen Backdrop -->
+  <rect width="1200" height="900" fill="url(#cook-bg)"/>
+  <circle cx="600" cy="240" r="460" fill="url(#warm-window)"/>
+
+  <!-- Background Birch Shelf & Jars -->
+  <g opacity="0.9">
+    <rect x="130" y="135" width="940" height="22" rx="11" fill="#D4A373"/>
+    <!-- Jars with Berries, Oats, Honey -->
+    <rect x="190" y="54" width="66" height="81" rx="12" fill="#FFFFFF" fill-opacity="0.78" stroke="#E2E8F0" stroke-width="3"/>
+    <rect x="198" y="88" width="50" height="40" rx="6" fill="#4F46E5" fill-opacity="0.75"/>
+    <rect x="196" y="44" width="54" height="14" rx="5" fill="#B45309"/>
+
+    <rect x="280" y="64" width="66" height="71" rx="12" fill="#FFFFFF" fill-opacity="0.78" stroke="#E2E8F0" stroke-width="3"/>
+    <rect x="288" y="86" width="50" height="42" rx="6" fill="#F59E0B" fill-opacity="0.8"/>
+    <rect x="286" y="54" width="54" height="14" rx="5" fill="#B45309"/>
+
+    <!-- Hanging Rainbow Bunting -->
+    <path d="M 410 56 Q 600 120 790 56" fill="none" stroke="#CBD5E1" stroke-width="3"/>
+    <polygon points="455,70 485,78 466,112" fill="#FF4D8D"/>
+    <polygon points="520,86 552,90 534,124" fill="#FFD166"/>
+    <polygon points="586,91 618,91 602,126" fill="#06D6A0"/>
+    <polygon points="652,86 684,90 668,124" fill="#38BDF8"/>
+    <polygon points="718,74 748,68 738,104" fill="#A855F7"/>
+
+    <!-- Ceramic Unicorn Pitcher on Shelf -->
+    <path d="M 920 135 L 932 68 Q 952 54 975 68 L 986 135 Z" fill="#FFFFFF" stroke="#E2D5F5" stroke-width="3"/>
+    <polygon points="948,58 958,28 966,58" fill="#FBBF24"/>
+  </g>
+
+  <!-- Birch Wooden Countertop -->
+  <rect x="0" y="610" width="1200" height="290" fill="url(#birch-counter)"/>
+  <line x1="0" y1="610" x2="1200" y2="610" stroke="#A67442" stroke-width="4" stroke-opacity="0.4"/>
+
+  <!-- Two Children in Pastel Aprons Helping Cook (Back Layer) -->
+  <!-- Child Left (with flour-dusted rainbow apron) -->
+  <g transform="translate(150, 215)">
+    <circle cx="145" cy="110" r="64" fill="#FDBA74"/>
+    <path d="M 80 105 Q 145 22 210 105" fill="#78350F"/>
+    <!-- Chef Hat with Rainbow Ribbon -->
+    <path d="M 102 68 C 82 28, 128 0, 148 18 C 170 -2, 214 28, 190 68 Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="3"/>
+    <rect x="102" y="64" width="88" height="14" rx="4" fill="url(#cook-rainbow)"/>
+    <!-- Smile & Cheeks -->
+    <circle cx="122" cy="116" r="5" fill="#1E1B4B"/>
+    <circle cx="168" cy="116" r="5" fill="#1E1B4B"/>
+    <path d="M 130 138 Q 145 152 160 138" fill="none" stroke="#9A3412" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="106" cy="130" r="10" fill="#FB7185" opacity="0.4"/>
+    <circle cx="184" cy="130" r="10" fill="#FB7185" opacity="0.4"/>
+    <!-- Body & Apron -->
+    <path d="M 66 250 C 66 190, 224 190, 224 250 L 236 395 L 54 395 Z" fill="#FF4D8D"/>
+    <path d="M 94 218 L 196 218 L 210 395 L 80 395 Z" fill="#FFFDF9" stroke="#FBCFE8" stroke-width="3"/>
+    <!-- Hands holding Wooden Whisk -->
+    <circle cx="212" cy="340" r="24" fill="#FDBA74"/>
+    <line x1="215" y1="322" x2="275" y2="418" stroke="#92400E" stroke-width="11" stroke-linecap="round"/>
+  </g>
+
+  <!-- Child Right (smiling & placing berries) -->
+  <g transform="translate(765, 225)">
+    <circle cx="145" cy="108" r="62" fill="#FED7AA"/>
+    <path d="M 80 100 Q 145 18 212 100" fill="#D97706"/>
+    <!-- Unicorn Headband Horn -->
+    <polygon points="145,42 158,6 168,45" fill="#FFD166" stroke="#F59E0B" stroke-width="2"/>
+    <circle cx="122" cy="114" r="5" fill="#1E1B4B"/>
+    <circle cx="168" cy="114" r="5" fill="#1E1B4B"/>
+    <path d="M 132 136 Q 145 148 158 136" fill="none" stroke="#9A3412" stroke-width="4" stroke-linecap="round"/>
+    <!-- Body & Mint Apron -->
+    <path d="M 68 242 C 68 184, 222 184, 222 242 L 234 385 L 56 385 Z" fill="#38BDF8"/>
+    <path d="M 96 212 L 194 212 L 208 385 L 82 385 Z" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="3"/>
+    <circle cx="78" cy="336" r="23" fill="#FED7AA"/>
+  </g>
+
+  <!-- Mixing Bowl with Batter (Left Foreground) -->
+  <g transform="translate(270, 560)">
+    <path d="M 12 40 Q 125 180 238 40 Z" fill="url(#bowl-ceramics)" stroke="#C4B5FD" stroke-width="4"/>
+    <ellipse cx="125" cy="40" rx="113" ry="26" fill="#FEF3C7" stroke="#C4B5FD" stroke-width="4"/>
+    <ellipse cx="125" cy="42" rx="94" ry="18" fill="#FDE68A"/>
+    <!-- Rainbow Sprinkles in Batter -->
+    <circle cx="92" cy="42" r="5" fill="#FF4D8D"/><circle cx="125" cy="38" r="5" fill="#4F46E5"/>
+    <circle cx="156" cy="44" r="5" fill="#06D6A0"/><circle cx="140" cy="48" r="4" fill="#F59E0B"/>
+  </g>
+
+  <!-- CENTERPIECE: Stack of Fluffy Blueberry Rainbow Pancakes on Ceramic Plate -->
+  <g transform="translate(492, 470)">
+    <!-- Plate -->
+    <ellipse cx="148" cy="240" rx="164" ry="42" fill="#FFFFFF" stroke="#E2D5F5" stroke-width="4"/>
+    <ellipse cx="148" cy="236" rx="134" ry="28" fill="#FAF5FF"/>
+
+    <!-- Stacked Pancakes (with rainbow tint edges) -->
+    <ellipse cx="148" cy="222" rx="108" ry="26" fill="url(#pancake-golden)" stroke="#B45309" stroke-width="2"/>
+    <ellipse cx="148" cy="196" rx="102" ry="25" fill="#FBCFE8" stroke="#DB2777" stroke-width="2"/>
+    <ellipse cx="148" cy="170" rx="98" ry="24" fill="url(#pancake-golden)" stroke="#B45309" stroke-width="2"/>
+    <ellipse cx="148" cy="144" rx="92" ry="23" fill="#BAE6FD" stroke="#0284C7" stroke-width="2"/>
+    <ellipse cx="148" cy="118" rx="86" ry="22" fill="url(#pancake-golden)" stroke="#B45309" stroke-width="2"/>
+
+    <!-- Maple Syrup / Berry Drizzle -->
+    <path d="M 88 112 Q 148 134 208 112 Q 214 146 196 154 Q 186 128 172 164 Q 158 130 144 174 Q 130 132 114 156 Q 94 128 88 112 Z" fill="#EC4899" fill-opacity="0.72"/>
+
+    <!-- Fresh Strawberries, Blueberries & Whipped Cloud -->
+    <path d="M 116 108 Q 148 56 180 108 Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <circle cx="118" cy="108" r="13" fill="#4338CA"/><circle cx="176" cy="106" r="13" fill="#4338CA"/>
+    <circle cx="148" cy="118" r="12" fill="#4338CA"/>
+    <path d="M 136 82 Q 148 52 162 82 Q 148 94 136 82 Z" fill="#EF4444"/>
+    <path d="M 96 226 Q 112 204 126 226 Q 112 238 96 226 Z" fill="#EF4444"/>
+    <circle cx="212" cy="226" r="11" fill="#4338CA"/><circle cx="230" cy="232" r="9" fill="#4338CA"/>
+  </g>
+
+  <!-- Unicorn Cookie Cutters & Wooden Rolling Pin (Right Foreground) -->
+  <g transform="translate(815, 675)">
+    <rect x="0" y="34" width="160" height="36" rx="18" transform="rotate(-12 80 52)" fill="#D97706" stroke="#92400E" stroke-width="3"/>
+    <rect x="-26" y="42" width="32" height="18" rx="9" transform="rotate(-12 80 52)" fill="#92400E"/>
+    <rect x="154" y="42" width="32" height="18" rx="9" transform="rotate(-12 80 52)" fill="#92400E"/>
+    <!-- Unicorn Cookie -->
+    <path d="M 218 46 C 224 22, 248 16, 272 20 L 284 4 L 292 24 C 306 28, 310 46, 294 60 L 302 82 L 282 74 L 240 76 L 232 88 L 220 72 Z" fill="#FDE68A" stroke="#D97706" stroke-width="3"/>
+    <circle cx="272" cy="34" r="3.5" fill="#78350F"/>
+  </g>
+
+  <!-- Rising Scent Clouds & Sparkles -->
+  <g fill="#FFD166">
+    <path d="M 556 390 L 562 404 L 576 410 L 562 416 L 556 430 L 550 416 L 536 410 L 550 404 Z" opacity="0.9"/>
+    <path d="M 684 356 L 689 367 L 700 372 L 689 377 L 684 388 L 679 377 L 668 372 L 679 367 Z" opacity="0.85"/>
+    <circle cx="622" cy="348" r="6" fill="#FF4D8D" opacity="0.75"/>
+    <circle cx="514" cy="364" r="5" fill="#38BDF8" opacity="0.75"/>
+  </g>
+</svg>
