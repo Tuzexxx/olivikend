@@ -7,8 +7,8 @@ Moderní dvoustánkový interaktivní web projektu **OLIVÍKEND** — společné
 ## Architektura & Použité knihovny
 
 - **Vite + Tailwind CSS v4 (`@tailwindcss/vite`)** — rychlý moderní build a neo-editoriální design systém (`Bricolage Grotesque`, `Instrument Serif`, `Plus Jakarta Sans`).
-- **GSAP + ScrollTrigger** — připnutá scrollytelling scéna na úvodní stránce (`index.html`) s plynulým prolínáním 5 kapitol.
-- **Lenis** — hladké setrvačné scrollování synchronizované se `ScrollTrigger`.
+- **Vlastní GPU WebGL GLSL Liquid-Prism Stage (`src/webglStage.js`)** — pohlcující fullscreen přechody mezi fotografiemi přes celou obrazovku s organickou vlnou a duhovou refrakcí při scrollu.
+- **GSAP + ScrollTrigger** & **Lenis** — plynulé setrvačné scrollování a kinetická typografie.
 - **Lucide Icons** — čisté vektorové ikony v celém rozhraní.
 - **Cross-Document View Transitions** (`@view-transition { navigation: auto; }`) a přístupný přepínač pohybu (`Pozastavit pohyb` / `Spustit pohyb`).
 
@@ -16,19 +16,21 @@ Moderní dvoustánkový interaktivní web projektu **OLIVÍKEND** — společné
 
 ```text
 olivikend/
-├── index.html                  # WOW úvodní scrollytelling stránka
+├── index.html                  # Fullscreen WebGL fluid scrollytelling zážitek
 ├── detaily.html                # Faktické detaily, Bellerwagen dílna, ceník a přihláška
 ├── vite.config.js
 ├── .github/workflows/deploy.yml
-├── public/assets/images/       # Všechny obrazové a SVG mockupy
+├── public/assets/images/       # Fullscreen fotografie a designové SVG mockupy
 │   ├── hero-flying-unicorn-expedition.jpg
 │   ├── expedition-forest-unicorns.jpg
 │   ├── olivie-atelier-founders.jpg
+│   ├── cooking-berries-pancakes.jpg
+│   ├── weekend-calm-coffee.jpg
 │   ├── bellerwagen-blueprint-mockup.svg
-│   ├── expedition-cloud-picnic.svg
-│   └── cooking-unicorn-kitchen.svg
+│   └── expedition-cloud-picnic.svg
 └── src/
     ├── styles/main.css
+    ├── webglStage.js
     ├── experience.js
     └── detaily.js
 ```

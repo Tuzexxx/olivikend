@@ -78,10 +78,10 @@
 }
 
 .glass-dark {
-  background: rgba(15, 11, 30, 0.68);
+  background: rgba(12, 9, 24, 0.56);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .glass-light {
@@ -89,6 +89,17 @@
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   border: 1px solid rgba(30, 22, 56, 0.1);
+}
+
+/* Cinematic gradient scrim over full-bleed photos for crisp editorial readability */
+.cinema-vignette {
+  background:
+    linear-gradient(180deg, rgba(9, 7, 17, 0.52) 0%, rgba(9, 7, 17, 0.18) 38%, rgba(9, 7, 17, 0.34) 68%, rgba(9, 7, 17, 0.84) 100%),
+    linear-gradient(95deg, rgba(9, 7, 17, 0.76) 0%, rgba(9, 7, 17, 0.36) 52%, rgba(9, 7, 17, 0.12) 100%);
+}
+
+.editorial-text-shadow {
+  text-shadow: 0 4px 28px rgba(9, 7, 17, 0.65), 0 1px 6px rgba(9, 7, 17, 0.55);
 }
 
 /* Visually hidden live region */
@@ -124,7 +135,7 @@
 }
 
 /* ==========================================================================
-   Scroll-driven Story Chapters & Marquee
+   Animations (detaily SVG builder + scroll cue + marquee)
    ========================================================================== */
 @keyframes marquee-scroll {
   from {
@@ -229,51 +240,6 @@
   html:not([data-motion="paused"]) .bellerwagen-stage.is-riding .svg-bubble {
     animation: bubble-rise 1.6s ease-out infinite;
   }
-}
-
-/* Reduced / Paused motion fallback for pinned scrollytelling */
-@media (prefers-reduced-motion: reduce) {
-  .story-pin-viewport {
-    height: auto !important;
-    min-height: 0 !important;
-    padding-block: 3rem !important;
-  }
-  .story-chapters-stack {
-    position: relative !important;
-    height: auto !important;
-    display: grid !important;
-    gap: 3rem !important;
-  }
-  .story-chapter {
-    position: relative !important;
-    inset: auto !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-    transform: none !important;
-    clip-path: none !important;
-  }
-}
-
-html[data-motion="paused"] .story-pin-viewport {
-  height: auto !important;
-  min-height: 0 !important;
-  padding-block: 3rem !important;
-}
-
-html[data-motion="paused"] .story-chapters-stack {
-  position: relative !important;
-  height: auto !important;
-  display: grid !important;
-  gap: 3rem !important;
-}
-
-html[data-motion="paused"] .story-chapter {
-  position: relative !important;
-  inset: auto !important;
-  opacity: 1 !important;
-  visibility: visible !important;
-  transform: none !important;
-  clip-path: none !important;
 }
 
 /* ==========================================================================

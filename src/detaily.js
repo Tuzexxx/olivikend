@@ -139,8 +139,8 @@ const MOCKUPS = {
   },
   cooking: {
     title: 'Společné vaření duhových lívanečků v kuchyňce Olívie',
-    src: './assets/images/cooking-unicorn-kitchen.svg',
-    alt: 'Děti v zástěrkách společně připravují borůvkové duhové lívanečky s ovocem.',
+    src: './assets/images/cooking-berries-pancakes.jpg',
+    alt: 'Nadýchané borůvkové a jahodové lívanečky ze společného vaření v kuchyňce Olívie.',
     desc: 'Po návratu z dopolední expedice si děti obléknou zástěrky a společně s průvodci připravují nadýchané borůvkové lívanečky z bio špaldové mouky, vykrajují jednorožčí sušenky a zdobí je čerstvými jahodami.',
     tags: ['Bio špalda', 'Bez rafinovaného cukru', 'Společné pečení']
   }
